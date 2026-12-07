@@ -1,0 +1,1148 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#fff8ed" />
+
+  <title>Arelio</title>
+
+  <link rel="icon" type="image/png" href="/assets/icon-arelio.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="/src/css/output.css" />
+  <link rel="stylesheet" href="/src/css/dashboard.css" />
+  <link rel="stylesheet" href="/src/css/language.css" />
+  <link rel="stylesheet" href="/src/css/overview.css" />
+  <link rel="stylesheet" href="/src/css/materials.css" />
+
+  <link rel="stylesheet" href="/src/css/quiz.css" />
+  <link rel="stylesheet" href="/src/css/planner.css" />
+  <link rel="stylesheet" href="/src/css/progress.css" />
+  <link rel="stylesheet" href="/src/css/achievements.css" />
+  <link rel="stylesheet" href="/src/css/profile.css" />
+  <link rel="stylesheet" href="/src/css/footer.css" />
+</head>
+
+<body class="dashboard-body">
+
+  <div class="dashboard-shell">
+
+    <!-- SIDEBAR DESKTOP -->
+    <aside class="sidebar" id="sidebar">
+
+      <!-- Logo -->
+      <div class="sidebar-brand">
+        <img src="/assets/arelio.png" alt="Arelio" />
+      </div>
+
+      <!-- Menu navigasi -->
+      <nav class="sidebar-navigation">
+
+        <p class="nav-label">WORKSPACE</p>
+
+        <button class="nav-item active" data-page="Dashboard">
+          <i data-lucide="layout-grid"></i>
+          <span>Dashboard</span>
+        </button>
+
+        <button class="nav-item" data-page="My Materials">
+          <i data-lucide="book-open"></i>
+          <span>My Materials</span>
+        </button>
+
+        <button class="nav-item" data-page="Quiz">
+          <i data-lucide="brain"></i>
+          <span>Quiz</span>
+        </button>
+
+        <button class="nav-item" data-page="Study Planner">
+          <i data-lucide="calendar-days"></i>
+          <span>Study Planner</span>
+        </button>
+
+        <button class="nav-item" data-page="My Progress">
+          <i data-lucide="chart-no-axes-combined"></i>
+          <span>My Progress</span>
+        </button>
+
+        <button class="nav-item" data-page="Achievements">
+          <i data-lucide="trophy"></i>
+          <span>Achievements</span>
+        </button>
+
+        <p class="nav-label secondary-label">PREFERENCES</p>
+
+        <button class="nav-item" data-page="Settings">
+          <i data-lucide="settings"></i>
+          <span>Settings</span>
+        </button>
+
+      </nav>
+
+      <!-- Profil pengguna -->
+      <div class="sidebar-footer">
+
+        <button class="profile-card" data-page="My Profile">
+          <div class="profile-avatar">
+            <i data-lucide="user-round"></i>
+          </div>
+
+          <div class="profile-info">
+            <strong id="sidebarUserName">Learner</strong>
+            <span>My account</span>
+          </div>
+
+          <i data-lucide="chevron-right"></i>
+        </button>
+
+        <button id="dashboardLogout" class="logout-button">
+          <i data-lucide="log-out"></i>
+          <span>Sign out</span>
+        </button>
+
+      </div>
+
+    </aside>
+
+
+    <!-- KONTEN UTAMA -->
+    <main class="dashboard-main">
+
+    <header class="dashboard-header">
+
+    <!-- Animated Glass Logo Mobile -->
+    <div class="mobile-brand-glass">
+      <img
+        class="mobile-brand"
+        src="/assets/arelio.png"
+        alt="Arelio"
+      />
+    </div>
+
+    <div class="page-heading">
+      <p>YOUR PERSONAL LEARNING SPACE</p>
+      <h1 id="pageTitle">Dashboard</h1>
+
+      <span class="page-subtitle" id="materialsSubtitle" hidden>
+        Simpan, kelola, dan pelajari apa pun yang kamu suka.
+      </span>
+    </div>
+
+    <!-- Language Switcher -->
+    <div class="language-switcher dashboard-language notranslate"
+        translate="no">
+
+        <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.7"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+        >
+        <circle cx="12" cy="12" r="9"/>
+        <path d="M3 12h18"/>
+        <ellipse cx="12" cy="12" rx="4" ry="9"/>
+        </svg>
+
+        <div class="gtranslate_wrapper"></div>
+
+    </div>
+
+    </header>
+
+    <!-- Konten sementara -->
+    
+    <!-- Welcome Banner -->
+    <section class="welcome-banner" id="welcomeBanner" hidden>
+
+    <div class="welcome-content">
+
+        <div class="welcome-badge">
+        <i data-lucide="sparkles"></i>
+        <span>YOUR DAILY BOOST</span>
+        </div>
+
+        <h2>
+        <span id="welcomeGreeting">Selamat datang,</span>
+        <span id="welcomeName" class="notranslate" translate="no">
+            Learner
+        </span>!
+        <span id="welcomeEmoji">👋</span>
+        </h2>
+
+        <p>
+        Satu langkah kecil hari ini, bisa jadi
+        kemajuan besar besok. Siap belajar sesuatu
+        yang baru?
+        </p>
+
+        <button type="button" class="welcome-button" id="startLearning">
+        Mulai belajar
+        <i data-lucide="arrow-right"></i>
+        </button>
+
+    </div>
+
+    <div class="welcome-art">
+        <img
+        src="/assets/arelio-welcome.png"
+        alt="Maskot Arelio"
+        />
+    </div>
+
+    </section> 
+
+
+<!-- ==================================================
+     LEARNING STATISTICS
+     ================================================== -->
+
+    <section class="learning-overview" id="learningOverview" hidden>
+
+    <div class="overview-heading">
+        <div>
+        <h2>Ringkasan Belajar</h2>
+        <p>Setiap kemajuan kecil itu berarti.</p>
+        </div>
+    </div>
+
+    <div class="statistics-grid">
+
+        <!-- Total Materi -->
+        <button
+        type="button"
+        class="stat-card stat-blue"
+        data-stat-page="My Materials"
+        >
+        <div class="stat-card-top">
+            <div class="stat-icon">
+            <i data-lucide="book-open"></i>
+            </div>
+
+            <i
+            class="stat-arrow"
+            data-lucide="arrow-up-right"
+            ></i>
+        </div>
+
+        <p class="stat-label">Total Materi</p>
+        <h3 id="totalMaterials">0</h3>
+        <span class="stat-description">
+            Materi yang tersimpan
+        </span>
+        </button>
+
+
+        <!-- Total Kuis -->
+        <button
+        type="button"
+        class="stat-card stat-pink"
+        data-stat-page="Quiz"
+        >
+        <div class="stat-card-top">
+            <div class="stat-icon">
+            <i data-lucide="brain"></i>
+            </div>
+
+            <i
+            class="stat-arrow"
+            data-lucide="arrow-up-right"
+            ></i>
+        </div>
+
+        <p class="stat-label">Kuis Selesai</p>
+        <h3 id="totalQuizzes">0</h3>
+        <span class="stat-description">
+            Latih pemahamanmu
+        </span>
+        </button>
+
+
+        <!-- Waktu Belajar -->
+        <button
+        type="button"
+        class="stat-card stat-yellow"
+        data-stat-page="Study Planner"
+        >
+        <div class="stat-card-top">
+            <div class="stat-icon">
+            <i data-lucide="clock"></i>
+            </div>
+
+            <i
+            class="stat-arrow"
+            data-lucide="arrow-up-right"
+            ></i>
+        </div>
+
+        <p class="stat-label">Waktu Belajar</p>
+        <h3 id="totalStudyTime">0 jam</h3>
+        <span class="stat-description">
+            Waktu yang kamu luangkan
+        </span>
+        </button>
+
+
+        <!-- Progres Belajar -->
+        <button
+        type="button"
+        class="stat-card stat-purple"
+        data-stat-page="My Progress"
+        >
+        <div class="stat-card-top">
+            <div class="stat-icon">
+            <i data-lucide="chart-no-axes-combined"></i>
+            </div>
+
+            <i
+            class="stat-arrow"
+            data-lucide="arrow-up-right"
+            ></i>
+        </div>
+
+        <p class="stat-label">Progres Belajar</p>
+        <h3 id="totalProgress">0%</h3>
+        <span class="stat-description">
+            Terus tumbuh setiap hari
+        </span>
+        </button>
+
+    </div>
+
+    </section>
+
+
+<!-- ==================================================
+     AKTIVITAS BELAJAR
+     ================================================== -->
+
+    <div class="dashboard-learning-grid"> 
+
+    <section class="learning-activity" id="learningActivity" hidden>
+
+    <div class="activity-header">
+
+        <div>
+        <h2>Aktivitas Belajar</h2>
+        <p>Lihat konsistensi belajarmu.</p>
+        </div>
+
+        <select id="activityPeriod" class="activity-period"
+                aria-label="Periode aktivitas belajar">
+        <option value="current">Minggu ini</option>
+        <option value="previous">Minggu lalu</option>
+        </select>
+
+    </div>
+
+    <!-- Total waktu belajar -->
+
+    <div class="activity-summary">
+
+        <div class="activity-icon">
+        <i data-lucide="clock"></i>
+        </div>
+
+        <div>
+        <h3 id="weeklyStudyTime">0 menit</h3>
+        <p>Total waktu belajar</p>
+        </div>
+
+    </div>
+
+    <!-- Grafik aktivitas mingguan -->
+
+    <div class="activity-chart">
+
+        <div class="chart-axis" id="activityAxis"></div>
+
+        <div class="chart-content">
+
+        <div class="chart-gridlines" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <div class="chart-bars" id="activityBars"></div>
+
+        </div>
+
+    </div>
+
+    <!-- Pesan motivasi -->
+
+    <div class="activity-message">
+
+        <i data-lucide="sprout"></i>
+
+        <p id="activityMessage">
+        Perjalanan hebat dimulai dari langkah kecil.
+        Yuk, mulai belajar hari ini!
+        </p>
+
+    </div>
+
+    </section>
+
+<!-- ==================================================
+     JADWAL BELAJAR
+     ================================================== -->
+
+    <section class="study-schedule" id="studySchedule" hidden>
+
+      <!-- Header jadwal -->
+      <div class="schedule-header">
+
+        <div>
+          <h2>Jadwal Belajar</h2>
+          <p>Atur waktumu, raih tujuanmu.</p>
+        </div>
+
+        <button type="button"
+                class="schedule-add"
+                id="addSchedule">
+          <i data-lucide="plus"></i>
+          <span>Tambah</span>
+        </button>
+
+      </div>
+
+      <!-- Navigasi kalender -->
+      <div class="schedule-calendar-header">
+
+        <h3 id="scheduleMonth">Desember 2026</h3>
+
+        <div class="schedule-controls">
+
+          <button type="button"
+                  id="previousWeek"
+                  aria-label="Minggu sebelumnya">
+            <i data-lucide="chevron-left"></i>
+          </button>
+
+          <button type="button"
+                  id="nextWeek"
+                  aria-label="Minggu berikutnya">
+            <i data-lucide="chevron-right"></i>
+          </button>
+
+        </div>
+
+      </div>
+
+      <!-- Kalender mingguan -->
+      <div class="schedule-days" id="scheduleDays"></div>
+
+      <!-- Informasi tanggal -->
+      <div class="schedule-date-info">
+
+        <h3 id="selectedScheduleDate"></h3>
+
+        <span id="scheduleCount">0 agenda</span>
+
+      </div>
+
+      <div id="dashboardAgendaList" class="sp-list"></div>
+      <!-- Kondisi belum memiliki jadwal -->
+      <div class="schedule-empty">
+
+        <div class="schedule-empty-icon">
+          <i data-lucide="calendar-days"></i>
+        </div>
+
+        <h3>Belum ada jadwal belajar</h3>
+
+        <p>
+          Luangkan sedikit waktu untuk belajar
+          sesuatu yang baru.
+        </p>
+
+      </div>
+
+      <!-- Akses ke Study Planner -->
+      <button type="button"
+              class="schedule-view-all"
+              id="viewAllSchedules">
+
+        Lihat semua jadwal
+
+        <i data-lucide="arrow-right"></i>
+
+      </button>
+
+    </section>
+    
+  </div>
+
+
+<!-- ==================================================
+     MATERI TERBARU & AKSES CEPAT
+     ================================================== -->
+
+<div class="dashboard-resources-grid"
+     id="dashboardResources" hidden>
+
+  <!-- MATERI TERBARU -->
+
+  <section class="recent-materials">
+
+    <div class="resource-header">
+
+      <div>
+        <h2>Materi Terbaru</h2>
+        <p>Lanjutkan perjalanan belajarmu.</p>
+      </div>
+
+      <button type="button"
+              class="resource-arrow"
+              data-quick-page="My Materials"
+              aria-label="Lihat semua materi">
+        <i data-lucide="arrow-up-right"></i>
+      </button>
+
+    </div>
+
+    <div class="materials-empty">
+
+      <div class="materials-empty-icon">
+        <i data-lucide="folder-open"></i>
+      </div>
+
+      <h3>Belum ada materi</h3>
+
+      <p>
+        Simpan materi pertamamu dan mulai
+        perjalanan belajar yang menyenangkan.
+      </p>
+
+      <button type="button"
+              class="upload-material-button"
+              data-quick-page="My Materials">
+
+        <i data-lucide="upload"></i>
+        Unggah materi
+
+      </button>
+
+    </div>
+
+    <button type="button"
+            class="materials-view-all"
+            data-quick-page="My Materials">
+
+      Lihat semua materi
+      <i data-lucide="arrow-right"></i>
+
+    </button>
+
+  </section>
+
+  <!-- AKSES CEPAT -->
+
+  <section class="quick-actions">
+
+    <div class="resource-header">
+
+      <div>
+        <h2>Akses Cepat</h2>
+        <p>Apa yang ingin kamu lakukan?</p>
+      </div>
+
+    </div>
+
+    <div class="quick-actions-grid">
+
+      <button type="button"
+              class="quick-card quick-blue"
+              data-quick-page="My Materials">
+
+        <i data-lucide="upload-cloud"></i>
+        <span>Unggah Materi</span>
+
+      </button>
+
+      <button type="button"
+              class="quick-card quick-pink"
+              data-quick-page="Quiz">
+
+        <i data-lucide="brain"></i>
+        <span>Buat Kuis</span>
+
+      </button>
+
+      <button type="button"
+              class="quick-card quick-yellow"
+              data-quick-page="Study Planner">
+
+        <i data-lucide="calendar-plus"></i>
+        <span>Atur Jadwal</span>
+
+      </button>
+
+      <button type="button"
+              class="quick-card quick-purple"
+              data-quick-page="My Progress">
+
+        <i data-lucide="chart-no-axes-combined"></i>
+        <span>Lihat Progres</span>
+
+      </button>
+
+    </div>
+
+    <div class="quick-message">
+
+      <i data-lucide="sparkles"></i>
+
+      <p>
+        Belajar jadi lebih mudah bersama Arelio.
+      </p>
+
+    </div>
+
+  </section>
+
+</div>
+
+
+<!-- ==================================================
+     MY MATERIALS - MATERI SAYA
+     ================================================== -->
+
+<section class="materials-page" id="materialsPage" hidden>
+
+  <!-- Statistik -->
+  <div class="materials-summary">
+
+    <div class="materials-summary-card">
+
+      <div class="materials-summary-icon folder-green">
+        <i data-lucide="folder"></i>
+      </div>
+
+      <div>
+        <strong id="materialsFolderCount">0</strong>
+        <span>Total folder</span>
+      </div>
+
+    </div>
+
+    <div class="materials-summary-card">
+
+      <div class="materials-summary-icon folder-purple">
+        <i data-lucide="files"></i>
+      </div>
+
+      <div>
+        <strong id="materialsFileCount">0</strong>
+        <span>Total materi</span>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- Tampilan pengguna baru -->
+    <div class="materials-onboarding" id="materialsOnboarding">
+
+    <div class="empty-folder-header">
+      <h2>Folder Belajar</h2>
+      <span>0 folder</span>
+    </div>
+
+    <div class="empty-folder-content">
+
+      <svg class="empty-folder-art"
+          viewBox="0 0 120 85"
+          fill="none"
+          aria-hidden="true">
+
+        <ellipse cx="60" cy="77"
+                rx="45" ry="5"
+                fill="#dfe5da"/>
+
+        <path
+          d="M13 24Q13 18 20 18H43L53 28H100Q106 28 106 35V67Q106 74 99 74H20Q13 74 13 67Z"
+          fill="#a1c89d"
+          stroke="#85b181"/>
+
+        <rect x="35" y="8"
+              width="51" height="53"
+              rx="5"
+              fill="#ffffff"
+              stroke="#d0dcce"
+              transform="rotate(7 35 8)"/>
+
+        <path
+          d="M46 23L76 27M45 32L69 35M44 41L72 44"
+          stroke="#cfdacb"
+          stroke-width="3"
+          stroke-linecap="round"/>
+
+        <path
+          d="M13 39Q13 33 20 33H104Q111 33 110 40L104 68Q103 74 97 74H21Q15 74 15 68Z"
+          fill="#d4e8cf"
+          stroke="#a1c89d"/>
+
+      </svg>
+
+      <h3>Belum ada folder</h3>
+
+      <p>Buat folder untuk mengatur materi belajarmu.</p>
+
+      <button type="button"
+              class="materials-primary"
+              id="createFirstFolder">
+
+        <i data-lucide="plus"></i>
+        Buat folder
+
+      </button>
+
+    </div>
+
+    
+<!-- PANDUAN SINGKAT -->
+
+    <div class="folder-quick-guide">
+
+      <h4>Cara memulai</h4>
+
+      <div class="folder-guide-grid">
+
+        <!-- Langkah 1 -->
+        <div class="folder-guide-step">
+
+          <div class="folder-guide-icon folder-green">
+            <i data-lucide="folder-plus"></i>
+          </div>
+
+          <div class="folder-guide-text">
+            <strong>1. Buat folder</strong>
+            <p>Tentukan topik belajarmu.</p>
+          </div>
+
+        </div>
+
+        <!-- Langkah 2 -->
+        <div class="folder-guide-step">
+
+          <div class="folder-guide-icon folder-blue">
+            <i data-lucide="upload-cloud"></i>
+          </div>
+
+          <div class="folder-guide-text">
+            <strong>2. Simpan materi</strong>
+            <p>Tambahkan file atau catatan.</p>
+          </div>
+
+        </div>
+
+        <!-- Langkah 3 -->
+        <div class="folder-guide-step">
+
+          <div class="folder-guide-icon folder-purple">
+            <i data-lucide="brain"></i>
+          </div>
+
+          <div class="folder-guide-text">
+            <strong>3. Mulai belajar</strong>
+            <p>Pelajari materi dan latihan kuis.</p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- Daftar folder pengguna -->
+  <div id="materialsWorkspace" hidden>
+
+    <div class="materials-search-row">
+
+  <!-- Kolom pencarian -->
+  <div class="materials-search">
+      <i data-lucide="search"></i>
+
+      <input type="search"
+            id="folderSearch"
+            placeholder="Cari folder belajarmu..."
+            aria-label="Cari folder belajar" />
+    </div>
+
+    <!-- Tombol folder baru -->
+    <button type="button"
+            class="materials-primary"
+            id="createFolderTop">
+      <i data-lucide="folder-plus"></i>
+      <span>Folder baru</span>
+    </button>
+
+  </div>
+
+    <div class="materials-section-title">
+      <h2>Folder Belajar</h2>
+      <span id="folderListCount">0 folder</span>
+    </div>
+
+    <div class="materials-folder-grid" id="folderGrid"></div>
+
+    <p class="materials-no-results" id="folderNoResults" hidden>
+      Folder yang kamu cari tidak ditemukan.
+    </p>
+
+  </div>
+
+  <!-- Isi folder -->
+  <div class="materials-folder-view" id="folderView" hidden>
+
+    <button type="button" class="materials-back" id="backToFolders">
+      <i data-lucide="arrow-left"></i>
+      Semua folder
+    </button>
+
+    <div class="materials-folder-heading">
+      <div class="opened-folder-icon" id="openedFolderIcon">
+        <i data-lucide="folder-open"></i>
+      </div>
+
+      <h2 id="openedFolderName" translate="no"></h2>
+      <p id="openedFolderCount">0 materi</p>
+    </div>
+
+    <div class="material-list-toolbar"><button type="button" class="materials-primary" id="uploadFolderMaterial" disabled><i data-lucide="plus"></i> Tambah materi</button></div>
+    <div class="drive-onboarding" id="driveOnboarding" hidden>
+      <div class="drive-logo-tile"><svg class="drive-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#0F9D58" d="M16 5 1 31l8 14L32 5z"/><path fill="#FFC107" d="M16 5h16l15 26H31z"/><path fill="#4285F4" d="M1 31h46l-8 14H9z"/></svg></div>
+      <h3>Ruang belajar, milikmu.</h3>
+      <p>Hubungkan Google Drive untuk menyimpan PDF dan gambar, serta mengaksesnya dari berbagai perangkat.</p>
+      <button type="button" class="drive-primary" id="connectDriveFolder"><i data-lucide="link-2"></i> Hubungkan Google Drive <i data-lucide="arrow-right"></i></button>
+      <small><i data-lucide="shield-check"></i> Arelio hanya meminta akses file yang digunakan melalui aplikasi.</small>
+    </div>
+    <div id="driveReadyPanel" hidden><small class="drive-feedback" id="driveFolderState"></small></div>
+    <div id="materialEmpty" class="materials-folder-empty" hidden>
+      <i data-lucide="file-plus"></i><h3>Belum ada materi</h3><p>Tambahkan materi pertamamu dan mulai belajar.</p>
+    </div>
+    <div id="materialList" class="material-list"></div>
+    <p id="materialStatus" class="drive-feedback" role="status"></p>
+    <p class="drive-feedback" id="driveFolderFeedback" role="status" aria-live="polite"></p>
+
+  </div>
+
+  <p id="materialsStatus"
+     class="materials-status"
+     role="status"
+     aria-live="polite"></p>
+
+</section>
+
+
+<!-- ==================================================
+     MODAL BUAT DAN EDIT FOLDER
+     ================================================== -->
+
+<dialog class="folder-dialog" id="folderDialog"
+        aria-labelledby="folderDialogTitle">
+
+  <form id="folderForm">
+
+    <div class="folder-dialog-header">
+
+      <div class="guide-icon folder-green">
+        <i data-lucide="folder-plus"></i>
+      </div>
+
+      <button type="button"
+              class="folder-dialog-close"
+              id="closeFolderDialog"
+              aria-label="Tutup">
+        <i data-lucide="x"></i>
+      </button>
+
+    </div>
+
+    <h2 id="folderDialogTitle">Buat folder baru</h2>
+
+    <p>Berikan identitas untuk ruang belajarmu.</p>
+
+    <label for="folderName">Nama folder</label>
+
+    <input type="text"
+           id="folderName"
+           placeholder="Contoh: Pemrograman Internet"
+           maxlength="60"
+           required />
+
+    <label>Warna folder</label>
+
+    <div class="folder-color-options">
+
+      <button type="button" class="folder-color folder-green"
+              data-folder-color="green" aria-label="Hijau"
+              aria-pressed="true"></button>
+
+      <button type="button" class="folder-color folder-blue"
+              data-folder-color="blue" aria-label="Biru"
+              aria-pressed="false"></button>
+
+      <button type="button" class="folder-color folder-pink"
+              data-folder-color="pink" aria-label="Pink"
+              aria-pressed="false"></button>
+
+      <button type="button" class="folder-color folder-yellow"
+              data-folder-color="yellow" aria-label="Kuning"
+              aria-pressed="false"></button>
+
+      <button type="button" class="folder-color folder-purple"
+              data-folder-color="purple" aria-label="Lavender"
+              aria-pressed="false"></button>
+
+    </div>
+
+    <p id="folderFormError" class="folder-form-error"
+       role="alert"></p>
+
+    <div class="folder-dialog-actions">
+
+      <button type="button" class="folder-cancel"
+              id="cancelFolderDialog">
+        Batal
+      </button>
+
+      <button type="submit" class="materials-primary"
+              id="saveFolder">
+        Buat folder
+      </button>
+
+    </div>
+
+  </form>
+
+</dialog>
+
+
+      <section id="settingsPage" class="drive-settings" hidden>
+        <h2>Layanan terhubung</h2>
+        <p>Kelola penyimpanan materi belajarmu.</p>
+        <article class="drive-settings-card">
+          <div class="drive-settings-heading"><div class="drive-logo-tile"><svg class="drive-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#0F9D58" d="M16 5 1 31l8 14L32 5z"/><path fill="#FFC107" d="M16 5h16l15 26H31z"/><path fill="#4285F4" d="M1 31h46l-8 14H9z"/></svg></div><div class="drive-account"><h3>Google Drive</h3><p id="driveAccountLabel" translate="no">Belum dihubungkan</p></div><span class="drive-state" id="driveSettingsState">Belum terhubung</span><button type="button" id="driveEditToggle" class="drive-edit-toggle" aria-label="Buka pengaturan Google Drive" aria-expanded="false" aria-controls="driveEditPanel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="drive-edit-pencil" aria-hidden="true"><path d="m16 3 5 5-12 12-6 1 1-6Z"/><path d="m13 6 5 5"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" class="drive-edit-close" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+          <div id="driveEditPanel" class="drive-edit-panel" hidden>
+          <p>PDF dan gambar akan disimpan pada Google Drive yang kamu pilih.</p>
+          <div class="drive-settings-actions">
+            <button type="button" class="drive-primary" id="connectDriveSettings">Hubungkan Google Drive</button>
+            <button type="button" class="drive-secondary" id="switchDrive" hidden>Ganti akun</button>
+            <button type="button" class="drive-secondary drive-danger" id="disconnectDrive" hidden>Putuskan koneksi</button>
+          </div>
+          <p class="drive-feedback" id="driveSettingsFeedback" role="status" aria-live="polite"></p>
+          <small>Memutuskan koneksi di Arelio tidak menghapus file. Untuk mencabut izin Google sepenuhnya, buka <a href="https://myaccount.google.com/connections" target="_blank" rel="noopener noreferrer">pengaturan akun Google</a>.</small>
+          </div>
+        </article>
+        <div id="profileSettingsExtras"></div>
+      </section>
+
+      <section id="profilePage" hidden></section>
+      <section id="plannerPage" hidden></section>
+      <section id="progressPage" hidden></section>
+      <section id="achievementsPage" hidden></section>
+      <section id="quizPage" class="quiz-page" hidden></section>
+      <section class="dashboard-placeholder">
+
+        <img
+          src="/assets/arelio-mascot.png"
+          alt="Maskot Arelio"
+        />
+
+        <h2 id="contentTitle">Welcome to Arelio!</h2>
+
+        <p>
+          Your learning space is taking shape.
+        </p>
+
+      </section>
+
+    </main>
+
+
+    <!-- NAVIGASI MOBILE -->
+    <nav class="bottom-navigation">
+
+      <button class="mobile-nav-item active" data-page="Dashboard">
+        <i data-lucide="house"></i>
+        <span>Home</span>
+      </button>
+
+      <button class="mobile-nav-item" data-page="My Materials">
+        <i data-lucide="book-open"></i>
+        <span>Materials</span>
+      </button>
+
+      <button class="mobile-nav-item" data-page="Quiz">
+        <i data-lucide="brain"></i>
+        <span>Quiz</span>
+      </button>
+
+      <button class="mobile-nav-item" data-page="Study Planner">
+        <i data-lucide="calendar-days"></i>
+        <span>Planner</span>
+      </button>
+
+      <button class="mobile-nav-item" id="openMobileMenu">
+        <i data-lucide="menu"></i>
+        <span>More</span>
+      </button>
+
+    </nav>
+
+
+<!-- ==================================================
+     MOBILE MORE POPOVER
+     ================================================== -->
+
+    <section
+      class="mobile-more-menu"
+      id="mobileMoreMenu"
+      aria-label="Menu tambahan"
+      inert
+    >
+
+      <!-- Profil pengguna -->
+      <button
+        type="button"
+        class="more-profile"
+        data-page="My Profile"
+      >
+
+        <div class="more-avatar">
+          <i data-lucide="user-round"></i>
+        </div>
+
+        <div class="more-profile-info">
+          <strong id="moreUserName"
+                  class="notranslate"
+                  translate="no">
+            Learner
+          </strong>
+          <span>Kelola profilmu</span>
+        </div>
+
+        <i data-lucide="chevron-right"></i>
+
+      </button>
+
+      <!-- Menu tambahan -->
+      <div class="more-menu-list">
+
+        <button
+          type="button"
+          class="more-item more-green"
+          data-page="My Progress"
+        >
+          <i data-lucide="chart-no-axes-combined"></i>
+          <span>Progres Belajar</span>
+        </button>
+
+        <button
+          type="button"
+          class="more-item more-yellow"
+          data-page="Achievements"
+        >
+          <i data-lucide="trophy"></i>
+          <span>Pencapaian</span>
+        </button>
+
+        <button
+          type="button"
+          class="more-item more-blue"
+          data-page="Settings"
+        >
+          <i data-lucide="settings"></i>
+          <span>Pengaturan</span>
+        </button>
+
+        <button
+          type="button"
+          class="more-item more-pink"
+          id="mobileMoreLogout"
+        >
+          <i data-lucide="log-out"></i>
+          <span>Keluar</span>
+        </button>
+
+      </div>
+
+    </section>
+
+    <!-- Overlay menu mobile -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  </div>
+
+
+<dialog id="materialDialog" class="folder-dialog material-dialog material-v2" aria-labelledby="materialDialogTitle">
+  <div class="folder-dialog-header"><div><h2 id="materialDialogTitle">Tambah materi</h2><p class="material-dialog-sub">Simpan bahan belajar dalam folder ini.</p></div><button type="button" id="closeMaterialDialog" class="folder-dialog-close" aria-label="Tutup"><i data-lucide="x"></i></button></div>
+  <form id="materialForm">
+    <div class="material-type-grid" role="group" aria-label="Jenis materi">
+      <button type="button" data-material-type="pdf" aria-pressed="true"><span class="material-type-icon folder-pink"><i data-lucide="file-text"></i></span><strong>PDF</strong></button>
+      <button type="button" data-material-type="image" aria-pressed="false"><span class="material-type-icon folder-blue"><i data-lucide="image"></i></span><strong>Gambar</strong></button>
+      <button type="button" data-material-type="text" aria-pressed="false"><span class="material-type-icon folder-yellow"><i data-lucide="notebook-pen"></i></span><strong>Catatan</strong></button>
+    </div>
+    <div id="materialFileFields">
+      <label class="material-picker" for="materialFile"><i data-lucide="cloud-upload"></i><strong id="materialPickedLabel">Pilih file</strong><small id="materialPickedDetail">Klik untuk memilih dokumen</small><input id="materialFile" type="file" accept="application/pdf,.pdf"></label>
+      <div id="materialNameFields" hidden><label for="materialFileName">Nama file</label><div class="material-name-input"><input id="materialFileName" type="text" maxlength="240" placeholder="Nama file"><span id="materialExtension"></span></div><small class="material-hint">Nama bisa diubah sebelum diunggah.</small></div>
+      <p class="material-hint"><i data-lucide="shield-check"></i> Disimpan di Google Drive pribadi, sesuai kuota akunmu.</p>
+    </div>
+    <div id="materialTextFields" hidden><label for="materialTitle">Judul catatan</label><input id="materialTitle" type="text" maxlength="150" placeholder="Judul materi"><label for="materialText">Isi catatan</label><textarea id="materialText" rows="5" maxlength="20000" placeholder="Tulis catatanmu di sini..."></textarea></div>
+    <p id="materialFormError" class="drive-feedback" role="status"></p>
+    <div class="material-dialog-actions"><button type="button" id="cancelMaterial" class="drive-secondary">Batal</button><button id="saveMaterial" type="submit" class="materials-primary material-save">Simpan materi</button></div>
+  </form>
+</dialog>
+<dialog id="renameMaterialDialog" class="folder-dialog material-dialog material-v2" aria-labelledby="renameMaterialTitle"><div class="folder-dialog-header"><h2 id="renameMaterialTitle">Ubah nama</h2><button type="button" id="closeRenameMaterial" class="folder-dialog-close" aria-label="Tutup"><i data-lucide="x"></i></button></div><form id="renameMaterialForm"><label for="renameMaterialName">Nama materi</label><div class="material-name-input"><input id="renameMaterialName" type="text" maxlength="240" required><span id="renameMaterialExtension"></span></div><p id="renameMaterialError" class="drive-feedback" role="status"></p><div class="material-dialog-actions"><button type="button" id="cancelRenameMaterial" class="drive-secondary">Batal</button><button type="submit" id="saveRenameMaterial" class="materials-primary material-save">Simpan perubahan</button></div></form></dialog>
+<dialog id="notePreviewDialog" class="arelio-viewer" aria-labelledby="notePreviewTitle">
+  <header class="av-header">
+    <button type="button" id="closeNotePreview" class="av-icon" aria-label="Kembali ke folder" title="Kembali ke folder"><i data-lucide="arrow-left"></i></button>
+    <div class="av-heading"><span class="av-kicker">ARELIO / MATERIAL READER</span><h2 id="notePreviewTitle" translate="no"></h2><p id="avMeta"></p></div>
+    <div class="av-header-actions"><button type="button" id="avDownload" class="av-icon" title="Unduh" aria-label="Unduh" disabled><i data-lucide="download"></i></button><button type="button" id="avFullscreen" class="av-icon" title="Layar penuh" aria-label="Layar penuh" aria-pressed="false"><i data-lucide="maximize"></i></button></div>
+  </header>
+  <div class="av-toolbar" id="avToolbar" hidden>
+    <div class="av-controls" id="avPages" hidden><button id="avPrev" type="button" class="av-icon" aria-label="Halaman sebelumnya"><i data-lucide="chevron-left"></i></button><span id="avPageLabel" aria-live="polite">1 / 1</span><button id="avNext" type="button" class="av-icon" aria-label="Halaman berikutnya"><i data-lucide="chevron-right"></i></button></div>
+    <div class="av-controls"><button type="button" id="avMinus" class="av-icon" aria-label="Perkecil"><i data-lucide="minus"></i></button><button type="button" id="avFit" class="av-fit" title="Sesuaikan lebar">100%</button><button type="button" id="avPlus" class="av-icon" aria-label="Perbesar"><i data-lucide="plus"></i></button></div>
+  </div>
+  <div id="avStatus" class="av-status" role="status"></div>
+  <button id="avRetry" type="button" class="av-retry" hidden>Hubungkan ulang / Coba lagi</button>
+  <div id="notePreviewBody" class="av-body" tabindex="0" aria-label="Isi materi"></div>
+  <footer class="av-footer"><span id="avLearningLabel">Progres materi</span><div class="av-footer-actions"><button type="button" id="avEdit" class="av-secondary" hidden><i data-lucide="pencil"></i><span>Edit catatan</span></button><button type="button" id="avSaveNote" class="av-secondary" hidden>Simpan catatan</button><button type="button" id="avLearned" class="av-primary"><i data-lucide="check-circle"></i><span>Tandai dipelajari</span></button></div></footer>
+</dialog>
+
+  <!-- Library ikon Lucide -->
+  <script src="https://unpkg.com/lucide@0.456.0/dist/umd/lucide.min.js"></script>
+
+  <script type="module" src="/src/js/dashboard.js"></script>
+  <script type="module" src="/src/js/language.js"></script>
+  <script type="module" src="/src/js/overview.js"></script>
+  <script type="module" src="/src/js/activity.js"></script>
+  <script type="module" src="/src/js/schedule.js"></script>
+  <script type="module" src="/src/js/materials.js"></script>
+
+
+
+  <script type="module" src="/src/js/quiz.js"></script>
+  <script type="module" src="/src/js/progress.js"></script>
+  <script type="module" src="/src/js/achievements.js"></script>
+  <script type="module" src="/src/js/profile.js"></script>
+  <script type="module" src="/src/js/footer.js"></script>
+</body>
+</html>

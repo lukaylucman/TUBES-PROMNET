@@ -1,0 +1,151 @@
+/* ==================================================
+   ARELIO LANGUAGE SWITCHER
+   ================================================== */
+
+.language-switcher {
+  position: relative;
+  z-index: 60;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  width: max-content;
+  padding: 10px 15px;
+
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(20px);
+
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  border-radius: 50px;
+
+  box-shadow: 0 4px 15px rgba(41, 43, 73, 0.06);
+
+  color: #292b49;
+  font-family: Inter, sans-serif;
+
+  transition: background 0.2s ease;
+}
+
+.language-switcher:hover {
+  background: rgba(255, 255, 255, 0.9);
+}
+
+/* Ikon globe */
+.language-switcher svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  color: #55566e;
+}
+
+/* Dropdown GTranslate */
+.gtranslate_wrapper select {
+  background: transparent;
+  border: none;
+  outline: none;
+
+  max-width: 150px;
+
+  color: #292b49;
+  font-family: Inter, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.gtranslate_wrapper select option {
+  background: #fffdfa;
+  color: #292b49;
+}
+
+/* Posisi halaman login */
+.login-language {
+  position: absolute;
+  top: 28px;
+  right: max(28px, calc((100% - 1120px) / 2));
+}
+
+/* Posisi dashboard */
+.dashboard-language {
+  margin-left: auto;
+}
+
+/* ==================================================
+   RESPONSIVE MOBILE
+   ================================================== */
+
+@media (max-width: 800px) {
+
+  /* Posisi tombol bahasa halaman login */
+  .login-language {
+    position: relative;
+    top: auto;
+    right: auto;
+
+    align-self: flex-end;
+    width: max-content;
+    margin: 0 0 12px auto;
+  }
+
+  /* Posisi tombol bahasa dashboard */
+  .dashboard-header {
+    position: relative;
+  }
+
+  .dashboard-language {
+    position: absolute;
+    top: 0;
+    right: 0;
+  }
+
+  /* Tampilan tombol lebih minimalis */
+  .language-switcher {
+    min-height: 34px;
+    padding: 7px 10px;
+    gap: 6px;
+
+    background: rgba(255, 255, 255, 0.65);
+    backdrop-filter: blur(16px);
+
+    border: 1px solid rgba(255, 255, 255, 0.9);
+    border-radius: 12px;
+
+    box-shadow: none;
+  }
+
+  /* Ikon globe */
+  .language-switcher svg {
+    width: 15px;
+    height: 15px;
+    color: #55566e;
+  }
+
+  /* Dropdown bahasa */
+  .gtranslate_wrapper select {
+    width: 108px;
+    max-width: 108px;
+
+    font-size: 11px;
+    font-weight: 600;
+
+    padding: 0;
+    margin: 0;
+
+    background: transparent;
+    color: #292b49;
+
+    text-overflow: ellipsis;
+  }
+}
+
+@media (max-width: 800px) {
+
+  .language-switcher {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+
+    background: rgba(255, 255, 255, 0.85);
+  }
+}

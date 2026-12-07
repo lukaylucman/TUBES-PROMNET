@@ -1,0 +1,963 @@
+
+/* ==================================================
+   1. PENGATURAN DASAR DASHBOARD
+   ================================================== */
+
+:root {
+  --cream: #fff8ed;
+  --green: #76b879;
+  --blue: #70c4d8;
+  --pink: #f39bb5;
+  --yellow: #ffc247;
+  --lavender: #b9a4e8;
+  --ink: #292b49;
+  --muted: #858599;
+}
+
+.dashboard-body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: Inter, sans-serif;
+}
+
+.dashboard-shell {
+  min-height: 100vh;
+}
+
+/* ==================================================
+   2. SIDEBAR DESKTOP
+   ================================================== */
+
+.sidebar {
+  position: fixed;
+  top: 16px;
+  bottom: 16px;
+  left: 16px;
+  z-index: 50;
+
+  width: 242px;
+  padding: 24px 16px 18px;
+
+  display: flex;
+  flex-direction: column;
+
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(20px);
+
+  border: 1px solid #fff;
+  border-radius: 25px;
+
+  box-shadow: 0 12px 40px rgba(41, 43, 73, 0.06);
+}
+
+/* Logo Arelio */
+.sidebar-brand {
+  padding: 5px 14px 26px;
+}
+
+.sidebar-brand img {
+  width: 140px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Navigasi */
+.sidebar-navigation {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.nav-label {
+  color: #aaa6af;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  margin: 12px 12px 8px;
+}
+
+.secondary-label {
+  margin-top: 26px;
+}
+
+/* Tombol navigasi */
+.nav-item {
+  width: 100%;
+  min-height: 44px;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 10px 13px;
+  border-radius: 12px;
+
+  color: #737387;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: left;
+
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.nav-item svg {
+  width: 19px;
+  height: 19px;
+  stroke-width: 1.8;
+  flex-shrink: 0;
+}
+
+.nav-item:hover {
+  background: #f0eee9;
+  color: var(--ink);
+}
+
+/* Menu yang sedang aktif */
+.nav-item.active {
+  background: #e5f1e3;
+  color: #54875d;
+  font-weight: 700;
+}
+
+/* ==================================================
+   3. PROFIL PENGGUNA
+   ================================================== */
+
+.sidebar-footer {
+  padding-top: 16px;
+  border-top: 1px solid #eeebe6;
+}
+
+.profile-card {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 10px 7px;
+  border-radius: 12px;
+  text-align: left;
+}
+
+.profile-card:hover {
+  background: #f5f2ed;
+}
+
+.profile-avatar {
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+
+  display: grid;
+  place-items: center;
+
+  background: #f7e0e9;
+  color: #b27b91;
+  border-radius: 13px;
+}
+
+.profile-avatar svg {
+  width: 19px;
+  height: 19px;
+}
+
+.profile-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.profile-info strong {
+  font-size: 12px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.profile-info span {
+  font-size: 10px;
+  color: var(--muted);
+}
+
+.profile-card > svg {
+  width: 15px;
+  height: 15px;
+  color: var(--muted);
+}
+
+.logout-button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  width: 100%;
+  padding: 12px 10px;
+
+  font-size: 12px;
+  color: #a87979;
+  border-radius: 10px;
+}
+
+.logout-button svg {
+  width: 18px;
+  height: 18px;
+}
+
+.logout-button:hover {
+  background: #fcebea;
+}
+
+/* ==================================================
+   4. KONTEN UTAMA
+   ================================================== */
+
+.dashboard-main {
+  margin-left: 274px;
+  padding: 30px 28px;
+  min-height: 100vh;
+}
+
+.dashboard-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 28px;
+}
+
+.page-heading p {
+  font-size: 10px;
+  color: #79a987;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  margin-bottom: 8px;
+}
+
+.page-heading h1 {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+/* Konten sementara */
+.dashboard-placeholder {
+  min-height: 450px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(255, 255, 255, 0.5);
+  border: 1px solid white;
+  border-radius: 28px;
+
+  text-align: center;
+  padding: 25px;
+}
+
+.dashboard-placeholder img {
+  width: 160px;
+  height: 160px;
+  object-fit: contain;
+}
+
+.dashboard-placeholder h2 {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 24px;
+  font-weight: 800;
+  margin-top: 16px;
+}
+
+.dashboard-placeholder p {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 9px;
+}
+
+/* Elemen khusus mobile */
+.mobile-brand,
+.bottom-navigation,
+.sidebar-overlay {
+  display: none;
+}
+
+/* ==================================================
+   5. RESPONSIVE MOBILE
+   ================================================== */
+
+@media (max-width: 800px) {
+
+  /* Sidebar menjadi menu geser */
+  .sidebar {
+    top: 0;
+    bottom: 0;
+    left: 0;
+
+    width: min(280px, 85vw);
+    border-radius: 0 26px 26px 0;
+
+    background: #fffdf8;
+
+    transform: translateX(-110%);
+    transition: transform 0.25s ease;
+    visibility: hidden;
+  }
+
+  .sidebar.is-open {
+    transform: translateX(0);
+    visibility: visible;
+  }
+
+  .sidebar-overlay.is-open {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 40;
+
+    background: rgba(41, 43, 73, 0.25);
+    backdrop-filter: blur(3px);
+  }
+
+  .dashboard-main {
+    margin-left: 0;
+    padding: 22px 18px 110px;
+    padding-bottom: calc(110px + env(safe-area-inset-bottom));
+  }
+
+  .dashboard-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .mobile-brand {
+    display: block;
+    width: 120px;
+    height: auto;
+  }
+
+  .page-heading h1 {
+    font-size: 25px;
+  }
+
+  .dashboard-placeholder {
+    min-height: 400px;
+  }
+
+  /* Bottom navigation mengambang */
+  .bottom-navigation {
+    position: fixed;
+    bottom: calc(12px + env(safe-area-inset-bottom));
+    left: 12px;
+    right: 12px;
+    z-index: 30;
+
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+
+    padding: 8px 4px;
+
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(20px);
+
+    border: 1px solid #fff;
+    border-radius: 23px;
+
+    box-shadow: 0 8px 35px rgba(41, 43, 73, 0.1);
+  }
+
+  .mobile-nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+
+    padding: 9px 3px;
+    color: #858599;
+
+    border-radius: 15px;
+  }
+
+  .mobile-nav-item svg {
+    width: 21px;
+    height: 21px;
+    stroke-width: 1.8;
+  }
+
+  .mobile-nav-item span {
+    font-size: 9px;
+    font-weight: 600;
+  }
+
+  .mobile-nav-item.active {
+    background: #e5f1e3;
+    color: #54875d;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sidebar,
+  .nav-item {
+    transition: none;
+  }
+}
+
+/* ==================================================
+   6. PENYESUAIAN SIDEBAR DESKTOP
+   ================================================== */
+
+@media (min-width: 801px) {
+
+  .sidebar {
+    padding: 20px 16px 14px;
+  }
+
+  /* Logo Arelio */
+  .sidebar-brand {
+    flex-shrink: 0;
+    padding: 0 14px 18px;
+  }
+
+  .sidebar-brand img {
+    width: 140px;
+    max-height: 52px;
+    object-fit: contain;
+  }
+
+  /* Navigasi menyesuaikan ruang yang tersedia */
+  .sidebar-navigation {
+    flex: 1;
+    min-height: 0;
+    gap: clamp(3px, 0.6vh, 7px);
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #d9e6d8 transparent;
+  }
+
+  /* Judul kategori menu */
+  .nav-label {
+    flex-shrink: 0;
+    margin: 10px 12px 6px;
+    font-size: 10px;
+  }
+
+  .secondary-label {
+    margin-top: 16px;
+  }
+
+  /* Ukuran menu menyesuaikan tinggi sidebar */
+  .nav-item {
+    flex: 1 0 36px;
+    min-height: 36px;
+    max-height: 58px;
+
+    padding: 8px 14px;
+    gap: 12px;
+    font-size: 13px;
+    border-radius: 13px;
+  }
+
+  .nav-item svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  /* Profil pengguna */
+  .sidebar-footer {
+    flex-shrink: 0;
+    padding-top: 12px;
+  }
+
+  .profile-card {
+    padding: 8px 7px;
+  }
+
+  .profile-avatar {
+    width: 38px;
+    height: 38px;
+  }
+
+  .profile-info strong {
+    font-size: 12px;
+  }
+
+  /* Tombol keluar */
+  .logout-button {
+    padding: 11px 10px;
+    font-size: 13px;
+  }
+}
+
+/* ==================================================
+   7. ARELIO MESH GRADIENT BACKGROUND
+   ================================================== */
+
+.dashboard-body {
+  min-height: 100vh;
+
+  background-color: #fff8ed;
+
+  background-image:
+
+    /* Pink - kanan atas */
+    radial-gradient(
+      ellipse at 100% 0%,
+      #f39bb5 0%,
+      transparent 55%
+    ),
+
+    /* Hijau - kiri bawah */
+    radial-gradient(
+      ellipse at 0% 100%,
+      #76b879 0%,
+      transparent 55%
+    ),
+
+    /* Lavender - kanan bawah */
+    radial-gradient(
+      ellipse at 100% 100%,
+      #b9a4e8 0%,
+      transparent 50%
+    ),
+
+    /* Biru - kiri atas */
+    radial-gradient(
+      ellipse at 0% 0%,
+      #70c4d8 0%,
+      transparent 50%
+    ),
+
+    /* Kuning - tengah bawah */
+    radial-gradient(
+      ellipse at 50% 100%,
+      #ffe09a 0%,
+      transparent 60%
+    );
+
+  background-size: 100% 100%;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+/* Liquid glass pada sidebar */
+.sidebar {
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+}
+
+/* Liquid glass pada area konten */
+.dashboard-placeholder {
+  background: rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+/* Penyesuaian tampilan mobile */
+@media (max-width: 800px) {
+
+  .sidebar {
+    background: #fffdf8;
+  }
+
+  .bottom-navigation {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(24px);
+  }
+}
+
+.dashboard-placeholder[hidden] {
+  display: none;
+}
+
+/* ==================================================
+   ANIMATED GLASS LOGO - MOBILE ONLY
+   ================================================== */
+
+/* Tidak ditampilkan pada desktop */
+.mobile-brand-glass {
+  display: none;
+}
+
+@media (max-width: 800px) {
+
+  .mobile-brand-glass {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: max-content;
+    padding: 5px 9px;
+
+    background: linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.55),
+      rgba(255, 255, 255, 0.18)
+    );
+
+    border: 1px solid rgba(255, 255, 255, 0.85);
+    border-radius: 12px;
+
+    box-shadow:
+      0 4px 12px rgba(41, 43, 73, 0.06),
+      inset 0 1px 2px rgba(255, 255, 255, 0.75);
+
+    overflow: hidden;
+    isolation: isolate;
+  }
+
+  /* Ukuran logo */
+  .mobile-brand-glass .mobile-brand {
+    display: block;
+    width: 110px;
+    height: auto;
+
+    padding: 0;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  /* Pantulan cahaya pada kaca */
+  .mobile-brand-glass::after {
+    content: "";
+    position: absolute;
+
+    top: -100%;
+    left: -80%;
+    width: 45%;
+    height: 300%;
+
+    background: linear-gradient(
+      90deg,
+      transparent,
+      rgba(255, 255, 255, 0.85),
+      transparent
+    );
+
+    pointer-events: none;
+    z-index: 3;
+
+    -webkit-animation: glassShine 4s infinite;
+    animation: glassShine 4s infinite;
+  }
+}
+
+/* Animasi dari kiri bawah ke kanan atas */
+@keyframes glassShine {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(35deg);
+  }
+
+  40%, 100% {
+    transform: translate3d(550%, 0, 0) rotate(35deg);
+  }
+}
+
+/* Aksesibilitas */
+@media (prefers-reduced-motion: reduce) {
+  .mobile-brand-glass::after {
+    animation: none;
+    display: none;
+  }
+}
+
+/* Posisi logo sidebar khusus desktop */
+@media (min-width: 801px) {
+
+  .sidebar-brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .sidebar-brand img {
+    margin: 0 auto;
+  }
+}
+
+
+/* ==================================================
+   ARELIO MOBILE MORE POPOVER
+   ================================================== */
+
+/* Menu tidak ditampilkan pada desktop */
+.mobile-more-menu {
+  display: none;
+}
+
+@media (max-width: 800px) {
+
+  /* Overlay transparan */
+  .sidebar-overlay.is-open {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+
+    background: transparent;
+
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+
+  /* Floating menu */
+  .mobile-more-menu {
+    position: fixed;
+
+    right: 12px;
+    bottom: calc(100px + env(safe-area-inset-bottom));
+
+    z-index: 110;
+
+    display: flex;
+    flex-direction: column;
+
+    width: min(235px, calc(100vw - 24px));
+
+    max-height: calc(100vh - 130px);
+    max-height: calc(100dvh - 130px);
+
+    padding: 10px;
+
+    background: linear-gradient(
+      145deg,
+      #fffdfa,
+      #f9f3ff
+    );
+
+    border: 1px solid #ffffff;
+    border-radius: 21px;
+
+    box-shadow:
+      0 12px 35px rgba(41, 43, 73, 0.16),
+      inset 0 1px 1px rgba(255, 255, 255, 0.9);
+
+    overflow-y: auto;
+
+    visibility: hidden;
+    pointer-events: none;
+    opacity: 0;
+
+    transform: translateY(10px) scale(0.95);
+    transform-origin: bottom right;
+
+    transition:
+      opacity 0.2s ease,
+      transform 0.25s ease,
+      visibility 0.25s;
+  }
+
+  /* Menu ketika dibuka */
+  .mobile-more-menu.is-open {
+    visibility: visible;
+    pointer-events: auto;
+    opacity: 1;
+
+    transform: translateY(0) scale(1);
+  }
+
+  /* Bottom navigation berada di atas overlay */
+  .bottom-navigation {
+    z-index: 120;
+  }
+
+  /* ==================================================
+     PROFIL PENGGUNA
+     ================================================== */
+
+  .more-profile {
+    display: flex;
+    align-items: center;
+
+    width: 100%;
+    padding: 10px;
+    gap: 10px;
+
+    margin-bottom: 9px;
+
+    background: linear-gradient(
+      135deg,
+      #e5dcf7,
+      #f3edf9
+    );
+
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 14px;
+
+    text-align: left;
+    cursor: pointer;
+  }
+
+  .more-avatar {
+    display: grid;
+    place-items: center;
+
+    width: 35px;
+    height: 35px;
+    flex-shrink: 0;
+
+    background: rgba(255, 255, 255, 0.7);
+    border-radius: 10px;
+
+    color: #8d73be;
+  }
+
+  .more-avatar svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .more-profile-info {
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+    min-width: 0;
+    gap: 4px;
+  }
+
+  .more-profile-info strong {
+    font-size: 12px;
+    font-weight: 700;
+    color: #292b49;
+
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+
+  .more-profile-info span {
+    font-size: 10px;
+    color: #77778b;
+  }
+
+  .more-profile > svg {
+    width: 14px;
+    height: 14px;
+    flex-shrink: 0;
+
+    color: #8d73be;
+  }
+
+  /* ==================================================
+     DAFTAR MENU
+     ================================================== */
+
+  .more-menu-list {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+
+    padding-top: 7px;
+    border-top: 1px solid #ebe7ef;
+  }
+
+  .more-item {
+    display: flex;
+    align-items: center;
+
+    width: 100%;
+    min-height: 44px;
+    padding: 5px 7px;
+    gap: 11px;
+
+    background: transparent;
+    border-radius: 11px;
+
+    text-align: left;
+    cursor: pointer;
+
+    transition: background 0.15s ease;
+  }
+
+  .more-item:active {
+    background: #efedea;
+  }
+
+  .more-item svg {
+    box-sizing: border-box;
+
+    width: 32px;
+    height: 32px;
+    padding: 7px;
+
+    flex-shrink: 0;
+
+    border-radius: 10px;
+    stroke-width: 1.8;
+  }
+
+  .more-item span {
+    font-size: 12px;
+    font-weight: 600;
+    color: #292b49;
+  }
+
+  /* Warna ikon */
+
+  .more-green svg {
+    background: #e2efdf;
+    color: #54875d;
+  }
+
+  .more-yellow svg {
+    background: #fff0c9;
+    color: #a9812b;
+  }
+
+  .more-blue svg {
+    background: #dceff5;
+    color: #438ea9;
+  }
+
+  .more-pink svg {
+    background: #f8dfe8;
+    color: #b96183;
+  }
+
+  .more-pink span {
+    color: #b96183;
+  }
+
+  .more-item.active {
+    background: #e5f1e3;
+  }
+
+  /* Tombol More ketika aktif */
+
+  #openMobileMenu[aria-expanded="true"] {
+    background: #e2efdf;
+    color: #54875d;
+  }
+
+  #openMobileMenu svg {
+    transition: transform 0.25s ease;
+  }
+
+  #openMobileMenu[aria-expanded="true"] svg {
+    transform: rotate(90deg);
+  }
+}
+
+/* Menghormati pengaturan animasi perangkat */
+@media (prefers-reduced-motion: reduce) {
+
+  .mobile-more-menu,
+  #openMobileMenu svg {
+    transition: none;
+  }
+}

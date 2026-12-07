@@ -1,0 +1,1988 @@
+/* ==================================================
+   1. WELCOME BANNER ARELIO
+   ================================================== */
+
+.welcome-banner {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  align-items: center;
+
+  min-height: 290px;
+  padding: 32px 36px;
+  margin-bottom: 24px;
+
+  background: linear-gradient(
+    115deg,
+    #e0f1df 0%,
+    #fff3dc 48%,
+    #f5ddeb 76%,
+    #e3d9f7 100%
+  );
+
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  border-radius: 28px;
+
+  box-shadow: 0 8px 30px rgba(41, 43, 73, 0.05);
+  overflow: hidden;
+}
+
+.welcome-banner[hidden] {
+  display: none;
+}
+
+/* ==================================================
+   2. KONTEN DAN SAPAAN
+   ================================================== */
+
+.welcome-content {
+  position: relative;
+  z-index: 2;
+  min-width: 0;
+}
+
+.welcome-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+
+  padding: 8px 12px;
+  margin-bottom: 18px;
+
+  background: rgba(255, 255, 255, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  border-radius: 50px;
+
+  color: #54875d;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.welcome-badge svg {
+  width: 15px;
+  height: 15px;
+}
+
+.welcome-content h2 {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: clamp(25px, 2.8vw, 38px);
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -0.045em;
+
+  color: #292b49;
+  overflow-wrap: anywhere;
+}
+
+.welcome-content p {
+  max-width: 450px;
+  margin-top: 12px;
+
+  font-size: 13px;
+  line-height: 1.8;
+  color: #68687a;
+}
+
+/* ==================================================
+   3. TOMBOL MULAI BELAJAR
+   ================================================== */
+
+.welcome-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+
+  min-height: 45px;
+  padding: 13px 21px;
+  margin-top: 22px;
+
+  background: #292b49;
+  color: white;
+  border-radius: 13px;
+
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: transform 0.2s, background 0.2s;
+}
+
+.welcome-button:hover {
+  background: #3d4062;
+  transform: translateY(-2px);
+}
+
+.welcome-button svg {
+  width: 17px;
+  height: 17px;
+}
+
+/* ==================================================
+   4. MASKOT DASHBOARD DESKTOP
+   ================================================== */
+
+.welcome-art {
+  position: absolute;
+
+  right: 0;
+  bottom: 0;
+
+  width: 48%;
+  height: 100%;
+
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+
+  pointer-events: none;
+}
+
+.welcome-art img {
+  display: block;
+
+  width: 100%;
+  height: auto;
+
+  max-width: none;
+  max-height: 100%;
+
+  object-fit: contain;
+  object-position: right bottom;
+}
+
+/* ==================================================
+   5. RESPONSIVE TABLET
+   ================================================== */
+
+@media (min-width: 801px) and (max-width: 1100px) {
+
+  .welcome-banner {
+    min-height: 270px;
+    padding: 26px;
+    grid-template-columns: 1.3fr 1fr;
+  }
+
+  .welcome-art {
+    width: 43%;
+  }
+
+  .welcome-content h2 {
+    font-size: 28px;
+  }
+}
+
+/* ==================================================
+   6. MOBILE-FIRST WELCOME BANNER
+   ================================================== */
+
+@media (max-width: 800px) {
+
+  .welcome-banner {
+    display: block;
+
+    min-height: auto;
+    padding: 22px 18px 18px;
+    margin-bottom: 18px;
+
+    border-radius: 24px;
+  }
+
+  /* Mengatur susunan konten mobile */
+  .welcome-content {
+    display: contents;
+  }
+
+  .welcome-banner {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .welcome-badge {
+    order: 1;
+    align-self: flex-start;
+
+    margin-bottom: 13px;
+    padding: 7px 10px;
+
+    font-size: 9px;
+  }
+
+  .welcome-content h2 {
+    order: 2;
+
+    font-size: clamp(24px, 6vw, 32px);
+    line-height: 1.3;
+    letter-spacing: -0.04em;
+
+    text-align: left;
+  }
+
+  .welcome-content p {
+    order: 3;
+
+    max-width: 100%;
+    margin: 9px 0 0;
+
+    font-size: 12px;
+    line-height: 1.7;
+
+    text-align: left;
+  }
+
+  /* Maskot besar pada layar HP */
+  .welcome-art {
+    order: 4;
+
+    position: relative;
+    right: auto;
+    bottom: auto;
+
+    width: 100%;
+    height: auto;
+
+    margin-top: 15px;
+
+    align-items: center;
+    justify-content: center;
+  }
+
+  .welcome-art img {
+    width: 100%;
+    max-width: 380px;
+    max-height: none;
+    height: auto;
+
+    object-fit: contain;
+    object-position: center bottom;
+  }
+
+  /* Tombol berada di bawah maskot */
+  .welcome-button {
+    order: 5;
+
+    width: 100%;
+    min-height: 46px;
+    margin-top: 16px;
+
+    border-radius: 13px;
+    font-size: 13px;
+  }
+}
+
+/* ==================================================
+   7. LAYAR HP KECIL
+   ================================================== */
+
+@media (max-width: 360px) {
+
+  .welcome-banner {
+    padding: 18px 15px 15px;
+  }
+
+  .welcome-content h2 {
+    font-size: 23px;
+  }
+
+  .welcome-content p {
+    font-size: 11px;
+  }
+}
+
+/* Aksesibilitas animasi */
+
+@media (prefers-reduced-motion: reduce) {
+  .welcome-button {
+    transition: none;
+  }
+}
+
+
+/* ==================================================
+   8. LEARNING OVERVIEW & STATISTICS
+   ================================================== */
+
+.learning-overview {
+  margin-bottom: 24px;
+  min-width: 0;
+}
+
+.learning-overview[hidden] {
+  display: none;
+}
+
+/* Judul statistik */
+
+.overview-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 16px;
+}
+
+.overview-heading h2 {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  color: #292b49;
+}
+
+.overview-heading p {
+  margin-top: 5px;
+  font-size: 12px;
+  color: #66667a;
+}
+
+/* ==================================================
+   9. STATISTICS GRID
+   ================================================== */
+
+.statistics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+/* Pengaturan umum kartu */
+
+.stat-card {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  min-width: 0;
+  min-height: 180px;
+  padding: 18px;
+
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 22px;
+
+  text-align: left;
+  cursor: pointer;
+
+  box-shadow: 0 6px 20px rgba(41, 43, 73, 0.04);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+/* Animasi ketika kartu disentuh */
+
+@media (hover: hover) {
+
+  .stat-card:hover {
+    transform: translateY(-4px);
+
+    box-shadow:
+      0 12px 28px rgba(41, 43, 73, 0.1);
+  }
+
+}
+
+.stat-card:active {
+  transform: scale(0.98);
+}
+
+.stat-card:focus-visible {
+  outline: 2px solid #292b49;
+  outline-offset: 3px;
+}
+
+/* ==================================================
+   10. WARNA STATISTICS CARDS
+   ================================================== */
+
+/* Biru */
+
+.stat-blue {
+  background: linear-gradient(
+    145deg,
+    #bce5ef,
+    #e4f5fa
+  );
+
+  --stat-accent: #438ea9;
+}
+
+/* Pink */
+
+.stat-pink {
+  background: linear-gradient(
+    145deg,
+    #f5bfd4,
+    #fce9f0
+  );
+
+  --stat-accent: #bd688c;
+}
+
+/* Kuning */
+
+.stat-yellow {
+  background: linear-gradient(
+    145deg,
+    #ffdc8c,
+    #fff3d4
+  );
+
+  --stat-accent: #a9812b;
+}
+
+/* Lavender */
+
+.stat-purple {
+  background: linear-gradient(
+    145deg,
+    #d2bff3,
+    #f0e8fc
+  );
+
+  --stat-accent: #8d73be;
+}
+
+/* ==================================================
+   11. IKON DAN ISI KARTU
+   ================================================== */
+
+.stat-card-top {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 15px;
+}
+
+/* Kotak ikon */
+
+.stat-icon {
+  width: 43px;
+  height: 43px;
+
+  display: grid;
+  place-items: center;
+
+  background: rgba(255, 255, 255, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 13px;
+
+  color: var(--stat-accent);
+}
+
+.stat-icon svg {
+  width: 22px;
+  height: 22px;
+  stroke-width: 1.8;
+}
+
+/* Ikon panah */
+
+.stat-arrow {
+  width: 17px;
+  height: 17px;
+  color: var(--stat-accent);
+  opacity: 0.8;
+}
+
+/* Nama statistik */
+
+.stat-label {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: #55566e;
+}
+
+/* Angka statistik */
+
+.stat-card h3 {
+  margin-top: 7px;
+
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.045em;
+
+  color: #292b49;
+}
+
+/* Keterangan kecil */
+
+.stat-description {
+  margin-top: auto;
+  padding-top: 9px;
+
+  font-size: 10px;
+  line-height: 1.5;
+  color: #66667a;
+}
+
+/* ==================================================
+   12. RESPONSIVE TABLET
+   ================================================== */
+
+@media (min-width: 801px) and (max-width: 1150px) {
+
+  .statistics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+/* ==================================================
+   13. RESPONSIVE MOBILE
+   ================================================== */
+
+@media (max-width: 800px) {
+
+  .learning-overview {
+    margin-bottom: 18px;
+  }
+
+  .overview-heading {
+    margin-bottom: 12px;
+  }
+
+  .overview-heading h2 {
+    font-size: 19px;
+  }
+
+  .overview-heading p {
+    font-size: 11px;
+  }
+
+  .statistics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .stat-card {
+    min-height: 154px;
+    padding: 14px;
+
+    border-radius: 19px;
+  }
+
+  .stat-card-top {
+    margin-bottom: 12px;
+  }
+
+  .stat-icon {
+    width: 37px;
+    height: 37px;
+    border-radius: 11px;
+  }
+
+  .stat-icon svg {
+    width: 19px;
+    height: 19px;
+  }
+
+  .stat-arrow {
+    width: 15px;
+    height: 15px;
+  }
+
+  .stat-label {
+    font-size: 11px;
+  }
+
+  .stat-card h3 {
+    font-size: 29px;
+  }
+
+  .stat-description {
+    font-size: 10px;
+  }
+
+}
+
+/* HP dengan layar kecil */
+
+@media (max-width: 360px) {
+
+  .statistics-grid {
+    gap: 9px;
+  }
+
+  .stat-card {
+    padding: 11px;
+    min-height: 140px;
+  }
+
+  .stat-card h3 {
+    font-size: 26px;
+  }
+
+  .stat-description {
+    display: none;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .stat-card {
+    transition: none;
+  }
+
+}
+
+
+/* ==================================================
+   14. AKTIVITAS BELAJAR
+   ================================================== */
+
+.learning-activity {
+  min-width: 0;
+  margin-bottom: 24px;
+  padding: 24px;
+
+  background: rgba(255, 253, 250, 0.84);
+  backdrop-filter: blur(20px);
+
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  border-radius: 26px;
+
+  box-shadow: 0 8px 30px rgba(41, 43, 73, 0.05);
+}
+
+.learning-activity[hidden] {
+  display: none;
+}
+
+/* Judul dan pilihan periode */
+
+.activity-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.activity-header h2 {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  color: #292b49;
+}
+
+.activity-header p {
+  margin-top: 5px;
+  font-size: 12px;
+  color: #77778b;
+}
+
+.activity-period {
+  appearance: none;
+  -webkit-appearance: none;
+
+  min-height: 40px;
+  padding: 10px 32px 10px 14px;
+
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23386b40' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E"),
+    linear-gradient(135deg, #b5dcb3, #e2f1df);
+
+  background-repeat: no-repeat;
+  background-position: right 12px center, center;
+
+  border: 1px solid #76b879;
+  border-radius: 12px;
+
+  font-size: 12px;
+  font-weight: 600;
+  color: #386b40;
+
+  cursor: pointer;
+}
+
+.activity-period:hover {
+  border-color: #54875d;
+}
+
+.activity-period option {
+  background: #f0f8ed;
+  color: #292b49;
+}
+
+.activity-period:focus-visible {
+  outline: 2px solid #76b879;
+  outline-offset: 2px;
+}
+
+/* ==================================================
+   15. TOTAL WAKTU BELAJAR
+   ================================================== */
+
+.activity-summary {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-top: 25px;
+}
+
+.activity-icon {
+  width: 46px;
+  height: 46px;
+
+  display: grid;
+  place-items: center;
+
+  background: #e0efdd;
+  border-radius: 14px;
+  color: #54875d;
+}
+
+.activity-icon svg {
+  width: 23px;
+  height: 23px;
+}
+
+.activity-summary h3 {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  color: #292b49;
+}
+
+.activity-summary p {
+  font-size: 11px;
+  color: #77778b;
+}
+
+/* ==================================================
+   16. GRAFIK MINGGUAN
+   ================================================== */
+
+.activity-chart {
+  display: grid;
+  grid-template-columns: 35px minmax(0, 1fr);
+  gap: 12px;
+  margin-top: 28px;
+}
+
+/* Angka pada sumbu vertikal */
+
+.chart-axis {
+  height: 180px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  font-size: 10px;
+  color: #77778b;
+  text-align: right;
+}
+
+.chart-content {
+  position: relative;
+  min-width: 0;
+}
+
+/* Garis horizontal grafik */
+
+.chart-gridlines {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+
+  height: 180px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  pointer-events: none;
+}
+
+.chart-gridlines span {
+  width: 100%;
+  border-top: 1px dashed #d9ddd7;
+}
+
+/* Batang grafik */
+
+.chart-bars {
+  position: relative;
+
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.chart-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+
+  min-width: 0;
+}
+
+.chart-track {
+  position: relative;
+
+  width: 100%;
+  max-width: 44px;
+  height: 180px;
+
+  background: rgba(118, 184, 121, 0.09);
+  border-radius: 9px;
+
+  overflow: hidden;
+}
+
+.chart-fill {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+
+  background: linear-gradient(
+    to top,
+    #76b879,
+    #b7dab2
+  );
+
+  border-radius: 8px;
+  transition: height 0.4s ease;
+}
+
+.chart-column.today .chart-track {
+  background: #deecd9;
+}
+
+.chart-day {
+  font-size: 11px;
+  font-weight: 500;
+  color: #77778b;
+}
+
+.chart-column.today .chart-day {
+  color: #54875d;
+  font-weight: 800;
+}
+
+/* ==================================================
+   17. PESAN MOTIVASI
+   ================================================== */
+
+.activity-message {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+
+  margin-top: 22px;
+  padding: 13px 15px;
+
+  background: #e8f2e5;
+  border: 1px solid #deebda;
+  border-radius: 13px;
+
+  color: #54875d;
+}
+
+.activity-message svg {
+  width: 21px;
+  height: 21px;
+  flex-shrink: 0;
+}
+
+.activity-message p {
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+/* ==================================================
+   18. RESPONSIVE MOBILE
+   ================================================== */
+
+@media (max-width: 800px) {
+
+  .learning-activity {
+    padding: 18px 15px;
+    margin-bottom: 18px;
+    border-radius: 22px;
+  }
+
+  .activity-header {
+    gap: 10px;
+  }
+
+  .activity-header h2 {
+    font-size: 17px;
+  }
+
+  .activity-header p {
+    font-size: 11px;
+  }
+
+  .activity-period {
+    font-size: 10px;
+    min-height: 44px;
+    padding: 7px 30px 7px 12px;
+  }
+
+  .activity-summary {
+    margin-top: 20px;
+  }
+
+  .activity-summary h3 {
+    font-size: 22px;
+  }
+
+  .activity-chart {
+    grid-template-columns: 27px minmax(0, 1fr);
+    gap: 7px;
+    margin-top: 22px;
+  }
+
+  .chart-bars {
+    gap: 8px;
+  }
+
+  .chart-track {
+    max-width: 27px;
+    height: 145px;
+    border-radius: 7px;
+  }
+
+  .chart-gridlines,
+  .chart-axis {
+    height: 145px;
+  }
+
+  .chart-axis,
+  .chart-day {
+    font-size: 9px;
+  }
+
+  .activity-message {
+    padding: 11px;
+    margin-top: 18px;
+  }
+
+  .activity-message p {
+    font-size: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chart-fill {
+    transition: none;
+  }
+}
+
+
+/* ==================================================
+   ARELIO - JADWAL BELAJAR
+   ================================================== */
+
+.study-schedule {
+  min-width: 0;
+  margin-bottom: 24px;
+  padding: 24px;
+
+  background: rgba(255, 253, 250, 0.87);
+
+  border: 1px solid #ffffff;
+  border-radius: 26px;
+
+  box-shadow: 0 8px 24px rgba(41, 43, 73, 0.05);
+}
+
+.study-schedule[hidden] {
+  display: none;
+}
+
+/* ==================================================
+   HEADER JADWAL
+   ================================================== */
+
+.schedule-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+
+  margin-bottom: 24px;
+}
+
+.schedule-header h2 {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+
+  color: #292b49;
+}
+
+.schedule-header p {
+  margin-top: 5px;
+  font-size: 12px;
+  color: #77778b;
+}
+
+/* Tombol tambah jadwal */
+
+.schedule-add {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+
+  min-height: 40px;
+  padding: 9px 15px;
+
+  background: linear-gradient(
+    135deg,
+    #b5dcb3,
+    #e2f1df
+  );
+
+  border: 1px solid #76b879;
+  border-radius: 12px;
+
+  color: #386b40;
+  font-size: 12px;
+  font-weight: 600;
+
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.schedule-add svg {
+  width: 17px;
+  height: 17px;
+}
+
+.schedule-add:hover {
+  border-color: #54875d;
+}
+
+/* ==================================================
+   NAVIGASI KALENDER
+   ================================================== */
+
+.schedule-calendar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 14px;
+}
+
+.schedule-calendar-header h3 {
+  font-size: 14px;
+  font-weight: 700;
+  color: #292b49;
+}
+
+.schedule-controls {
+  display: flex;
+  gap: 7px;
+}
+
+.schedule-controls button {
+  display: grid;
+  place-items: center;
+
+  width: 36px;
+  height: 36px;
+
+  background: #f2f0ec;
+  border: 1px solid #e8e5e0;
+  border-radius: 10px;
+
+  color: #77778b;
+  cursor: pointer;
+}
+
+.schedule-controls button:hover {
+  background: #e5f1e3;
+  color: #54875d;
+}
+
+.schedule-controls svg {
+  width: 17px;
+  height: 17px;
+}
+
+/* ==================================================
+   KALENDER MINGGUAN
+   ================================================== */
+
+.schedule-days {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.schedule-day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  min-width: 0;
+  min-height: 94px;
+  padding: 12px 5px;
+
+  background: #f4f3ef;
+  border: 1px solid #ebe9e4;
+  border-radius: 16px;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+.schedule-day-name {
+  font-size: 11px;
+  color: #77778b;
+}
+
+.schedule-day-number {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 24px;
+  font-weight: 800;
+
+  color: #292b49;
+}
+
+/* Penanda hari ini */
+
+.schedule-day.today {
+  border-color: #76b879;
+}
+
+/* Tanggal yang dipilih */
+
+.schedule-day.selected {
+  background: linear-gradient(
+    145deg,
+    #76b879,
+    #94c993
+  );
+
+  border-color: #76b879;
+}
+
+.schedule-day.selected .schedule-day-name,
+.schedule-day.selected .schedule-day-number {
+  color: #ffffff;
+}
+
+.schedule-day-dot {
+  width: 5px;
+  height: 5px;
+
+  background: transparent;
+  border-radius: 50%;
+}
+
+.schedule-day.today .schedule-day-dot {
+  background: #76b879;
+}
+
+.schedule-day.selected .schedule-day-dot {
+  background: #ffffff;
+}
+
+/* ==================================================
+   INFORMASI AGENDA
+   ================================================== */
+
+.schedule-date-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+
+  margin: 22px 0 13px;
+}
+
+.schedule-date-info h3 {
+  font-size: 13px;
+  font-weight: 700;
+  color: #292b49;
+}
+
+.schedule-date-info span {
+  font-size: 11px;
+  color: #858599;
+}
+
+/* ==================================================
+   EMPTY STATE
+   ================================================== */
+
+.schedule-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 175px;
+  padding: 24px 16px;
+
+  background: linear-gradient(
+    145deg,
+    #eee6f8,
+    #f7f2fc
+  );
+
+  border: 1px solid #ffffff;
+  border-radius: 19px;
+
+  text-align: center;
+}
+
+.schedule-empty-icon {
+  display: grid;
+  place-items: center;
+
+  width: 55px;
+  height: 55px;
+  margin-bottom: 13px;
+
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 17px;
+
+  color: #9278c3;
+}
+
+.schedule-empty-icon svg {
+  width: 28px;
+  height: 28px;
+  stroke-width: 1.7;
+}
+
+.schedule-empty h3 {
+  font-size: 14px;
+  font-weight: 700;
+  color: #292b49;
+}
+
+.schedule-empty p {
+  max-width: 290px;
+  margin-top: 7px;
+
+  font-size: 11px;
+  line-height: 1.7;
+  color: #77778b;
+}
+
+/* Tombol lihat semua */
+
+.schedule-view-all {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  width: 100%;
+  min-height: 44px;
+  margin-top: 12px;
+
+  font-size: 12px;
+  font-weight: 600;
+  color: #54875d;
+
+  cursor: pointer;
+}
+
+.schedule-view-all svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* ==================================================
+   RESPONSIVE MOBILE
+   ================================================== */
+
+@media (max-width: 800px) {
+
+  .study-schedule {
+    padding: 18px 14px;
+    margin-bottom: 18px;
+    border-radius: 22px;
+  }
+
+  .schedule-header {
+    gap: 8px;
+    margin-bottom: 19px;
+  }
+
+  .schedule-header h2 {
+    font-size: 17px;
+  }
+
+  .schedule-header p {
+    font-size: 11px;
+  }
+
+  .schedule-add {
+    min-height: 44px;
+    padding: 8px 10px;
+    font-size: 11px;
+  }
+
+  .schedule-add svg {
+    width: 15px;
+    height: 15px;
+  }
+
+  .schedule-calendar-header h3 {
+    font-size: 12px;
+  }
+
+  .schedule-controls button {
+    width: 44px;
+    height: 44px;
+  }
+
+  .schedule-days {
+    gap: 5px;
+  }
+
+  .schedule-day {
+    min-height: 73px;
+    padding: 8px 2px;
+    gap: 6px;
+    border-radius: 10px;
+  }
+
+  .schedule-day-name {
+    font-size: 9px;
+  }
+
+  .schedule-day-number {
+    font-size: 17px;
+  }
+
+  .schedule-date-info {
+    margin-top: 18px;
+  }
+
+  .schedule-date-info h3 {
+    font-size: 11px;
+  }
+
+  .schedule-empty {
+    min-height: 150px;
+    padding: 20px 12px;
+    border-radius: 15px;
+  }
+
+  .schedule-empty h3 {
+    font-size: 12px;
+  }
+
+  .schedule-empty p {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 360px) {
+
+  .schedule-days {
+    gap: 4px;
+  }
+
+  .schedule-day-number {
+    font-size: 15px;
+  }
+
+  .schedule-day-name {
+    font-size: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .schedule-day {
+    transition: none;
+  }
+}
+
+
+/* ==================================================
+   AKTIVITAS & JADWAL BELAJAR - DESKTOP GRID
+   ================================================== */
+
+/* Mobile tetap menggunakan layout sebelumnya */
+.dashboard-learning-grid {
+  min-width: 0;
+}
+
+.dashboard-learning-grid:not(:has(> section:not([hidden]))) {
+  display: none;
+}
+
+/* Khusus desktop */
+@media (min-width: 1101px) {
+
+  .dashboard-learning-grid {
+    display: grid;
+    grid-template-columns:
+      minmax(0, 1.3fr)
+      minmax(0, 1fr);
+
+    width: 100%;
+    gap: 18px;
+    align-items: stretch;
+
+    margin-bottom: 24px;
+  }
+
+  .dashboard-learning-grid > .learning-activity,
+  .dashboard-learning-grid > .study-schedule {
+    width: 100%;
+    box-sizing: border-box;
+    min-width: 0;
+    margin-bottom: 0;
+    padding: 20px;
+    border-radius: 24px;
+  }
+
+  /* ==============================
+     AKTIVITAS BELAJAR
+     ============================== */
+
+  .dashboard-learning-grid .activity-header h2 {
+    font-size: 18px;
+  }
+
+  .dashboard-learning-grid .activity-header p {
+    font-size: 11px;
+  }
+
+  .dashboard-learning-grid .activity-summary {
+    margin-top: 20px;
+  }
+
+  .dashboard-learning-grid .activity-summary h3 {
+    font-size: 23px;
+  }
+
+  .dashboard-learning-grid .activity-chart {
+    margin-top: 23px;
+    gap: 8px;
+  }
+
+  .dashboard-learning-grid .chart-bars {
+    gap: 8px;
+  }
+
+  .dashboard-learning-grid .chart-track {
+    max-width: 36px;
+    height: 160px;
+  }
+
+  .dashboard-learning-grid .chart-axis,
+  .dashboard-learning-grid .chart-gridlines {
+    height: 160px;
+  }
+
+  .dashboard-learning-grid .activity-message {
+    margin-top: 18px;
+    padding: 11px;
+  }
+
+  .dashboard-learning-grid .activity-message p {
+    font-size: 10px;
+  }
+
+  /* ==============================
+     JADWAL BELAJAR
+     ============================== */
+
+  .dashboard-learning-grid .study-schedule:not([hidden]) {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .dashboard-learning-grid .schedule-header {
+    margin-bottom: 18px;
+  }
+
+  .dashboard-learning-grid .schedule-header h2 {
+    font-size: 18px;
+  }
+
+  .dashboard-learning-grid .schedule-header p {
+    font-size: 11px;
+  }
+
+  .dashboard-learning-grid .schedule-add {
+    padding: 8px 11px;
+    font-size: 11px;
+  }
+
+  .dashboard-learning-grid .schedule-days {
+    gap: 5px;
+  }
+
+  .dashboard-learning-grid .schedule-day {
+    min-height: 72px;
+    padding: 9px 3px;
+    gap: 6px;
+    border-radius: 11px;
+  }
+
+  .dashboard-learning-grid .schedule-day-name {
+    font-size: 10px;
+  }
+
+  .dashboard-learning-grid .schedule-day-number {
+    font-size: 19px;
+  }
+
+  .dashboard-learning-grid .schedule-date-info {
+    margin: 18px 0 11px;
+  }
+
+  .dashboard-learning-grid .schedule-empty {
+    flex: 1;
+    min-height: 120px;
+    padding: 14px 10px;
+  }
+
+  .dashboard-learning-grid .schedule-empty-icon {
+    width: 42px;
+    height: 42px;
+    margin-bottom: 9px;
+    border-radius: 13px;
+  }
+
+  .dashboard-learning-grid .schedule-empty-icon svg {
+    width: 23px;
+    height: 23px;
+  }
+
+  .dashboard-learning-grid .schedule-empty h3 {
+    font-size: 12px;
+  }
+
+  .dashboard-learning-grid .schedule-empty p {
+    font-size: 10px;
+  }
+
+  .dashboard-learning-grid .schedule-view-all {
+    margin-top: 8px;
+    min-height: 35px;
+    font-size: 11px;
+  }
+}
+
+
+/* ==================================================
+   ARELIO - MATERI TERBARU & AKSES CEPAT
+   ================================================== */
+
+.dashboard-resources-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 18px;
+  margin-bottom: 24px;
+  min-width: 0;
+}
+
+.dashboard-resources-grid[hidden] {
+  display: none;
+}
+
+.recent-materials,
+.quick-actions {
+  display: flex;
+  flex-direction: column;
+
+  min-width: 0;
+  padding: 20px;
+
+  background: rgba(255, 253, 250, 0.87);
+  border: 1px solid #ffffff;
+  border-radius: 24px;
+
+  box-shadow: 0 8px 24px rgba(41, 43, 73, 0.05);
+}
+
+/* ==================================================
+   HEADER KARTU
+   ================================================== */
+
+.resource-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+
+  margin-bottom: 18px;
+}
+
+.resource-header h2 {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+
+  color: #292b49;
+}
+
+.resource-header p {
+  margin-top: 5px;
+
+  font-size: 11px;
+  line-height: 1.5;
+  color: #77778b;
+}
+
+.resource-arrow {
+  display: grid;
+  place-items: center;
+
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+
+  background: #e0efdd;
+  border: 1px solid #d1e6ce;
+  border-radius: 11px;
+
+  color: #54875d;
+  cursor: pointer;
+}
+
+.resource-arrow svg {
+  width: 17px;
+  height: 17px;
+}
+
+/* ==================================================
+   MATERI TERBARU - EMPTY STATE
+   ================================================== */
+
+.materials-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  flex: 1;
+  min-height: 220px;
+  padding: 22px 16px;
+
+  background: linear-gradient(
+    145deg,
+    #dceef5,
+    #f0f7fa
+  );
+
+  border: 1px solid #ffffff;
+  border-radius: 18px;
+
+  text-align: center;
+}
+
+.materials-empty-icon {
+  display: grid;
+  place-items: center;
+
+  width: 55px;
+  height: 55px;
+  margin-bottom: 13px;
+
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid #ffffff;
+  border-radius: 17px;
+
+  color: #438ea9;
+}
+
+.materials-empty-icon svg {
+  width: 28px;
+  height: 28px;
+  stroke-width: 1.7;
+}
+
+.materials-empty h3 {
+  font-size: 14px;
+  font-weight: 700;
+  color: #292b49;
+}
+
+.materials-empty p {
+  max-width: 280px;
+  margin-top: 8px;
+
+  font-size: 11px;
+  line-height: 1.7;
+  color: #66667a;
+}
+
+/* Tombol unggah */
+
+.upload-material-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  min-height: 40px;
+  margin-top: 16px;
+  padding: 10px 16px;
+
+  background: #292b49;
+  border-radius: 11px;
+
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.upload-material-button svg {
+  width: 16px;
+  height: 16px;
+}
+
+.upload-material-button:hover {
+  background: #3d4062;
+}
+
+.materials-view-all {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  min-height: 40px;
+  margin-top: 10px;
+
+  font-size: 11px;
+  font-weight: 600;
+  color: #54875d;
+
+  cursor: pointer;
+}
+
+.materials-view-all svg {
+  width: 15px;
+  height: 15px;
+}
+
+/* ==================================================
+   AKSES CEPAT
+   ================================================== */
+
+.quick-actions-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+
+  flex: 1;
+}
+
+.quick-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+
+  min-width: 0;
+  min-height: 112px;
+  padding: 15px;
+  gap: 14px;
+
+  border: 1px solid #ffffff;
+  border-radius: 17px;
+
+  text-align: left;
+  cursor: pointer;
+
+  transition: transform 0.2s ease;
+}
+
+.quick-card svg {
+  width: 25px;
+  height: 25px;
+  stroke-width: 1.8;
+}
+
+.quick-card span {
+  font-size: 12px;
+  font-weight: 700;
+  color: #292b49;
+}
+
+@media (hover: hover) {
+  .quick-card:hover {
+    transform: translateY(-3px);
+  }
+}
+
+.quick-card:active {
+  transform: scale(0.97);
+}
+
+/* Warna kartu */
+
+.quick-blue {
+  background: linear-gradient(
+    145deg, #bce5ef, #e4f5fa
+  );
+
+  color: #438ea9;
+}
+
+.quick-pink {
+  background: linear-gradient(
+    145deg, #f5bfd4, #fce9f0
+  );
+
+  color: #bd688c;
+}
+
+.quick-yellow {
+  background: linear-gradient(
+    145deg, #ffdc8c, #fff3d4
+  );
+
+  color: #a9812b;
+}
+
+.quick-purple {
+  background: linear-gradient(
+    145deg, #d2bff3, #f0e8fc
+  );
+
+  color: #8d73be;
+}
+
+/* Pesan kecil */
+
+.quick-message {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  margin-top: 14px;
+  padding: 12px;
+
+  background: #e8f2e5;
+  border-radius: 12px;
+
+  color: #54875d;
+}
+
+.quick-message svg {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+}
+
+.quick-message p {
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+/* ==================================================
+   DESKTOP
+   ================================================== */
+
+@media (min-width: 1101px) {
+
+  .dashboard-resources-grid {
+    grid-template-columns:
+      minmax(0, 1.3fr)
+      minmax(0, 1fr);
+
+    align-items: stretch;
+  }
+}
+
+/* ==================================================
+   RESPONSIVE MOBILE
+   ================================================== */
+
+@media (max-width: 800px) {
+
+  .dashboard-resources-grid {
+    gap: 18px;
+    margin-bottom: 18px;
+  }
+
+  .recent-materials,
+  .quick-actions {
+    padding: 16px;
+    border-radius: 22px;
+  }
+
+  .resource-header h2 {
+    font-size: 17px;
+  }
+
+  .resource-arrow {
+    width: 44px;
+    height: 44px;
+  }
+
+  .materials-empty {
+    min-height: 200px;
+    padding: 18px 12px;
+  }
+
+  .upload-material-button {
+    min-height: 44px;
+  }
+
+  .materials-view-all {
+    min-height: 44px;
+  }
+
+  .quick-actions-grid {
+    gap: 10px;
+  }
+
+  .quick-card {
+    min-height: 100px;
+    padding: 13px;
+    border-radius: 15px;
+  }
+
+  .quick-card svg {
+    width: 23px;
+    height: 23px;
+  }
+
+  .quick-card span {
+    font-size: 11px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .quick-card {
+    transition: none;
+  }
+}
