@@ -118,14 +118,14 @@ function openLegal(data) {
 // Tombol membuka ketentuan layanan
 document.getElementById("openTerms")
   .addEventListener("click", () => {
-    openLegal(termsData);
+    window.location.assign("/terms");
   });
 
 
 // Tombol membuka kebijakan privasi
 document.getElementById("openPrivacy")
   .addEventListener("click", () => {
-    openLegal(privacyData);
+    window.location.assign("/privacy");
   });
 
 
