@@ -81,6 +81,12 @@ function changePage(page) {
     page === "Dashboard" ? "Welcome to Arelio!" : page;
 
   closeSidebar();
+  // Reset posisi scroll setiap navigasi halaman
+  window.scrollTo({
+    top: 0,
+    left: 0,
+    behavior: "instant"
+  });
 }
 
 // Event klik setiap menu
@@ -172,6 +178,9 @@ onAuthStateChanged(auth, (user) => {
     window.location.replace("/");
     return;
   }
+
+  // Membersihkan URL dashboard
+  window.history.replaceState(null, "", "/");
 
   // Menampilkan nama pengguna pada sidebar
   document.getElementById("sidebarUserName").textContent =

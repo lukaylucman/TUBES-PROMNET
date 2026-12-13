@@ -1,3 +1,1914 @@
-#plannerPage[hidden],#studySchedule .schedule-empty[hidden]{display:none!important}#plannerPage{color:#292b49;min-width:0;display:grid;gap:16px;padding-bottom:24px;font-family:Inter,sans-serif}.sp-intro{font-size:13px;color:#68687a}.sp-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.sp-panel{min-width:0;background:rgba(255,253,250,.92);border:1px solid #fff;border-radius:22px;padding:22px;box-shadow:0 4px 16px #292b4908}.sp-stat{display:block;font:800 25px 'Plus Jakarta Sans',sans-serif;margin-bottom:6px}.sp-panel small{font-size:12px;color:#62647a}.sp-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}.sp-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.sp-head h2,.sp-panel h2,.sp-dialog h2{font:800 18px 'Plus Jakarta Sans',sans-serif;letter-spacing:-.03em}.sp-controls,.sp-agenda-actions{display:flex;align-items:center;gap:5px}.sp-button,.sp-primary,.sp-icon{border:1px solid #dedee5;border-radius:10px;padding:10px 13px;background:#fff;color:#292b49;font-size:12px;font-weight:600;cursor:pointer}.sp-primary{background:#292b49;border-color:#292b49;color:white}.sp-button:hover,.sp-icon:hover{background:#f1f5ed}.sp-primary:hover{background:#414463}.sp-icon{display:grid;place-items:center;width:34px;height:34px;padding:6px;background:#ffffff9c;border:0;flex-shrink:0}.sp-icon svg{width:17px;height:17px}.sp-calendar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:7px;margin-top:16px}.sp-weekday{text-align:center;font-size:11px;color:#68687a}.sp-day{position:relative;min-height:56px;border:1px solid transparent;border-radius:11px;background:#f4f3ef;font-size:14px;font-weight:700;cursor:pointer;color:#292b49;padding:8px 2px 15px}.sp-day.selected{background:#dcefd9;border-color:#9cc69a;color:#326540}.sp-day.outside{opacity:.48}.sp-dot{position:absolute;bottom:6px;left:50%;transform:translateX(-50%);width:5px;height:5px;border-radius:50%;background:#54875d}.sp-list{display:grid;gap:10px;margin-top:14px}.sp-agenda{--sp-accent:#54875d;--sp-bg:#dcefd9;display:flex;align-items:center;gap:12px;padding:13px;border-radius:13px;background:var(--sp-bg);color:#292b49;min-width:0}.sp-purple{--sp-accent:#7254a2;--sp-bg:#e5dcf7}.sp-blue{--sp-accent:#33798c;--sp-bg:#d7edf5}.sp-pink{--sp-accent:#a44c75;--sp-bg:#f8dce7}.sp-yellow{--sp-accent:#886820;--sp-bg:#ffedc2}.sp-time{flex:0 0 58px;align-self:stretch;display:grid;place-items:center;padding-right:12px;border-right:1px solid color-mix(in srgb,var(--sp-accent) 42%,transparent);color:var(--sp-accent);font-weight:700;font-size:13px;font-variant-numeric:tabular-nums}.sp-agenda-info{flex:1;min-width:0;overflow-wrap:anywhere}.sp-agenda-info strong{display:block;font-size:13px}.sp-agenda-info small,.sp-agenda-info p{display:block;margin-top:4px;font-size:11px;color:var(--sp-accent)}.sp-done .sp-agenda-info strong{text-decoration:line-through}.sp-menu{position:relative}.sp-menu summary{list-style:none}.sp-menu summary::-webkit-details-marker{display:none}.sp-dropdown{position:absolute;z-index:10;right:0;top:38px;display:grid;gap:4px;min-width:130px;padding:6px;background:white;border:1px solid #e5e3e1;border-radius:10px;box-shadow:0 6px 20px #292b4920}.sp-dropdown button{text-align:left}.sp-ai{background:#f0e9f8;display:grid;gap:10px}.sp-ai p,.sp-status,.sp-empty{font-size:12px;color:#68687a;line-height:1.6}.sp-ai .sp-primary{justify-self:start}.sp-dialog{position:fixed;inset:0;margin:auto;width:min(92vw,500px);max-height:88dvh;overflow:auto;background:#fffdfa;border:1px solid white;border-radius:22px;padding:22px;color:#292b49;box-shadow:0 16px 60px #292b4930}.sp-dialog::backdrop{background:#292b4955}.sp-form{display:grid;gap:12px;margin-top:16px}.sp-field{display:grid;gap:6px;font-size:12px;font-weight:600}.sp-field input,.sp-field select,.sp-field textarea{min-width:0;width:100%;border:1px solid #dedee5;border-radius:10px;padding:11px;background:white;color:#292b49;font:inherit}.sp-field select{appearance:none;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23292b49' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 14px center;padding-right:38px}.sp-consent{display:flex;align-items:flex-start;gap:8px;font-size:11px;color:#62647a}.sp-preview{background:#eef3e9;border-radius:10px;padding:10px;font-size:12px}.sp-clock{font-size:25px;font-weight:800;font-variant-numeric:tabular-nums}.sp-button:disabled,.sp-primary:disabled{opacity:.55;cursor:not-allowed}#studySchedule .schedule-day.has-agenda .schedule-day-dot{background:#76b879;opacity:1}#dashboardAgendaList .sp-agenda{padding:10px;gap:9px}#dashboardAgendaList .sp-time{flex-basis:48px;padding-right:8px;font-size:11px}#dashboardAgendaList:empty{display:none}@media(max-width:600px){.sp-panel{padding:15px;border-radius:18px}.sp-stats{gap:7px}.sp-stats .sp-panel{padding:12px 9px}.sp-stat{font-size:18px}.sp-panel small{font-size:10px}.sp-calendar{gap:4px}.sp-day{min-height:44px}.sp-agenda{gap:8px;padding:10px;flex-wrap:wrap}.sp-time{flex-basis:48px;padding-right:8px}.sp-agenda-actions{margin-left:auto}.sp-icon{width:30px;height:30px}.sp-dialog{padding:16px}}
 
-.sp-timer{display:grid;gap:14px}.sp-timer-title{display:block;margin-top:5px;overflow-wrap:anywhere}.sp-timer-actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}.sp-stop{border:1px solid #e9c6cd;border-radius:10px;padding:10px 13px;background:#fff1f3;color:#a43f49;font-size:12px;font-weight:600;cursor:pointer}.sp-action{display:inline-flex;align-items:center;flex-direction:row-reverse;gap:6px;border:1px solid #ffffffb0;background:#ffffffaa;color:var(--sp-accent);border-radius:9px;padding:8px;font-size:11px;font-weight:600;cursor:pointer;white-space:nowrap}.sp-action svg,.sp-material-badge svg{width:14px;height:14px;flex-shrink:0}.sp-action[aria-pressed=true]{background:#54875d;color:white}.sp-agenda-actions{flex-wrap:wrap;justify-content:flex-end}.sp-material-badge{display:flex;align-items:center;gap:5px;width:fit-content;max-width:100%;margin-top:6px;padding:4px 7px;border-radius:7px;background:#eee5fa;color:#7254a2;font-size:11px;line-height:1.4;white-space:normal}.sp-agenda{flex-wrap:wrap}.sp-agenda-info{min-width:120px}.sp-preview .sp-field{margin-top:8px}@media(max-width:800px){.sp-agenda-actions{flex-basis:100%;margin-left:0}.sp-timer-actions{justify-content:stretch}.sp-timer-actions button{flex:1}.sp-action{white-space:normal}}
+/* ========================================
+   STUDY PLANNER — BASE STYLE
+======================================== */
+
+#plannerPage[hidden],
+#studySchedule .schedule-empty[hidden] {
+    display: none !important;
+}
+
+#plannerPage {
+    color: #292b49;
+    min-width: 0;
+    display: grid;
+    gap: 16px;
+    padding-bottom: 24px;
+    font-family: Inter, sans-serif;
+}
+
+.sp-intro {
+    font-size: 13px;
+    color: #68687a;
+}
+
+.sp-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.sp-panel {
+    min-width: 0;
+    background: rgba(255, 253, 250, .92);
+    border: 1px solid #fff;
+    border-radius: 22px;
+    padding: 22px;
+    box-shadow: 0 4px 16px #292b4908;
+}
+
+.sp-stat {
+    display: block;
+    font: 800 25px 'Plus Jakarta Sans', sans-serif;
+    margin-bottom: 6px;
+}
+
+.sp-panel small {
+    font-size: 12px;
+    color: #62647a;
+}
+
+.sp-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+}
+
+.sp-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.sp-head h2,
+.sp-panel h2,
+.sp-dialog h2 {
+    font: 800 18px 'Plus Jakarta Sans', sans-serif;
+    letter-spacing: -.03em;
+}
+
+
+/* ========================================
+   BUTTONS & CONTROLS
+======================================== */
+
+.sp-controls,
+.sp-agenda-actions {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.sp-button,
+.sp-primary,
+.sp-icon {
+    border: 1px solid #dedee5;
+    border-radius: 10px;
+    padding: 10px 13px;
+    background: #fff;
+    color: #292b49;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.sp-primary {
+    background: #292b49;
+    border-color: #292b49;
+    color: white;
+}
+
+.sp-button:hover,
+.sp-icon:hover {
+    background: #f1f5ed;
+}
+
+.sp-primary:hover {
+    background: #414463;
+}
+
+.sp-icon {
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    padding: 6px;
+    background: #ffffff9c;
+    border: 0;
+    flex-shrink: 0;
+}
+
+.sp-icon svg {
+    width: 17px;
+    height: 17px;
+}
+
+
+/* ========================================
+   CALENDAR
+======================================== */
+
+.sp-calendar {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 7px;
+    margin-top: 16px;
+}
+
+.sp-weekday {
+    text-align: center;
+    font-size: 11px;
+    color: #68687a;
+}
+
+.sp-day {
+    position: relative;
+    min-height: 56px;
+    border: 1px solid transparent;
+    border-radius: 11px;
+    background: #f4f3ef;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    color: #292b49;
+    padding: 8px 2px 15px;
+}
+
+.sp-day.selected {
+    background: #dcefd9;
+    border-color: #9cc69a;
+    color: #326540;
+}
+
+.sp-day.outside {
+    opacity: .48;
+}
+
+.sp-dot {
+    position: absolute;
+    bottom: 6px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: #54875d;
+}
+
+
+/* ========================================
+   STUDY AGENDA
+======================================== */
+
+.sp-list {
+    display: grid;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+.sp-agenda {
+    --sp-accent: #54875d;
+    --sp-bg: #dcefd9;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px;
+    border-radius: 13px;
+    background: var(--sp-bg);
+    color: #292b49;
+    min-width: 0;
+}
+
+.sp-purple {
+    --sp-accent: #7254a2;
+    --sp-bg: #e5dcf7;
+}
+
+.sp-blue {
+    --sp-accent: #33798c;
+    --sp-bg: #d7edf5;
+}
+
+.sp-pink {
+    --sp-accent: #a44c75;
+    --sp-bg: #f8dce7;
+}
+
+.sp-yellow {
+    --sp-accent: #886820;
+    --sp-bg: #ffedc2;
+}
+
+.sp-time {
+    flex: 0 0 58px;
+    align-self: stretch;
+    display: grid;
+    place-items: center;
+    padding-right: 12px;
+    border-right: 1px solid color-mix(
+        in srgb,
+        var(--sp-accent) 42%,
+        transparent
+    );
+    color: var(--sp-accent);
+    font-weight: 700;
+    font-size: 13px;
+    font-variant-numeric: tabular-nums;
+}
+
+.sp-agenda-info {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.sp-agenda-info strong {
+    display: block;
+    font-size: 13px;
+}
+
+.sp-agenda-info small,
+.sp-agenda-info p {
+    display: block;
+    margin-top: 4px;
+    font-size: 11px;
+    color: var(--sp-accent);
+}
+
+.sp-done .sp-agenda-info strong {
+    text-decoration: line-through;
+}
+
+
+/* ========================================
+   DROPDOWN MENU
+======================================== */
+
+.sp-menu {
+    position: relative;
+}
+
+.sp-menu summary {
+    list-style: none;
+}
+
+.sp-menu summary::-webkit-details-marker {
+    display: none;
+}
+
+.sp-dropdown {
+    position: absolute;
+    z-index: 10;
+    right: 0;
+    top: 38px;
+    display: grid;
+    gap: 4px;
+    min-width: 130px;
+    padding: 6px;
+    background: white;
+    border: 1px solid #e5e3e1;
+    border-radius: 10px;
+    box-shadow: 0 6px 20px #292b4920;
+}
+
+.sp-dropdown button {
+    text-align: left;
+}
+
+
+/* ========================================
+   AI SCHEDULE
+======================================== */
+
+.sp-ai {
+    background: #f0e9f8;
+    display: grid;
+    gap: 10px;
+}
+
+.sp-ai p,
+.sp-status,
+.sp-empty {
+    font-size: 12px;
+    color: #68687a;
+    line-height: 1.6;
+}
+
+.sp-ai .sp-primary {
+    justify-self: start;
+}
+
+
+/* ========================================
+   DIALOG & FORM
+======================================== */
+
+.sp-dialog {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    width: min(92vw, 500px);
+    max-height: 88dvh;
+    overflow: auto;
+    background: #fffdfa;
+    border: 1px solid white;
+    border-radius: 22px;
+    padding: 22px;
+    color: #292b49;
+    box-shadow: 0 16px 60px #292b4930;
+}
+
+.sp-dialog::backdrop {
+    background: #292b4955;
+}
+
+.sp-form {
+    display: grid;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.sp-field {
+    display: grid;
+    gap: 6px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.sp-field input,
+.sp-field select,
+.sp-field textarea {
+    min-width: 0;
+    width: 100%;
+    border: 1px solid #dedee5;
+    border-radius: 10px;
+    padding: 11px;
+    background: white;
+    color: #292b49;
+    font: inherit;
+}
+
+.sp-field select {
+    appearance: none;
+    background: white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23292b49' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E")
+        no-repeat right 14px center;
+    padding-right: 38px;
+}
+
+.sp-consent {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 11px;
+    color: #62647a;
+}
+
+.sp-preview {
+    background: #eef3e9;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 12px;
+}
+
+.sp-clock {
+    font-size: 25px;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+}
+
+.sp-button:disabled,
+.sp-primary:disabled {
+    opacity: .55;
+    cursor: not-allowed;
+}
+
+
+/* ========================================
+   DASHBOARD SCHEDULE INTEGRATION
+======================================== */
+
+#studySchedule .schedule-day.has-agenda .schedule-day-dot {
+    background: #76b879;
+    opacity: 1;
+}
+
+#dashboardAgendaList .sp-agenda {
+    padding: 10px;
+    gap: 9px;
+}
+
+#dashboardAgendaList .sp-time {
+    flex-basis: 48px;
+    padding-right: 8px;
+    font-size: 11px;
+}
+
+#dashboardAgendaList:empty {
+    display: none;
+}
+
+
+/* ========================================
+   BASE RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 600px) {
+    .sp-panel {
+        padding: 15px;
+        border-radius: 18px;
+    }
+
+    .sp-stats {
+        gap: 7px;
+    }
+
+    .sp-stats .sp-panel {
+        padding: 12px 9px;
+    }
+
+    .sp-stat {
+        font-size: 18px;
+    }
+
+    .sp-panel small {
+        font-size: 10px;
+    }
+
+    .sp-calendar {
+        gap: 4px;
+    }
+
+    .sp-day {
+        min-height: 44px;
+    }
+
+    .sp-agenda {
+        gap: 8px;
+        padding: 10px;
+        flex-wrap: wrap;
+    }
+
+    .sp-time {
+        flex-basis: 48px;
+        padding-right: 8px;
+    }
+
+    .sp-agenda-actions {
+        margin-left: auto;
+    }
+
+    .sp-icon {
+        width: 30px;
+        height: 30px;
+    }
+
+    .sp-dialog {
+        padding: 16px;
+    }
+}
+
+
+/* ========================================
+   FOCUS TIMER
+======================================== */
+
+.sp-timer {
+    display: grid;
+    gap: 14px;
+}
+
+.sp-timer-title {
+    display: block;
+    margin-top: 5px;
+    overflow-wrap: anywhere;
+}
+
+.sp-timer-actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+
+.sp-stop {
+    border: 1px solid #e9c6cd;
+    border-radius: 10px;
+    padding: 10px 13px;
+    background: #fff1f3;
+    color: #a43f49;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+
+/* ========================================
+   AGENDA ACTIONS & MATERIAL BADGE
+======================================== */
+
+.sp-action {
+    display: inline-flex;
+    align-items: center;
+    flex-direction: row-reverse;
+    gap: 6px;
+    border: 1px solid #ffffffb0;
+    background: #ffffffaa;
+    color: var(--sp-accent);
+    border-radius: 9px;
+    padding: 8px;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.sp-action svg,
+.sp-material-badge svg {
+    width: 14px;
+    height: 14px;
+    flex-shrink: 0;
+}
+
+.sp-action[aria-pressed=true] {
+    background: #54875d;
+    color: white;
+}
+
+.sp-agenda-actions {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+
+.sp-material-badge {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    width: fit-content;
+    max-width: 100%;
+    margin-top: 6px;
+    padding: 4px 7px;
+    border-radius: 7px;
+    background: #eee5fa;
+    color: #7254a2;
+    font-size: 11px;
+    line-height: 1.4;
+    white-space: normal;
+}
+
+.sp-agenda {
+    flex-wrap: wrap;
+}
+
+.sp-agenda-info {
+    min-width: 120px;
+}
+
+.sp-preview .sp-field {
+    margin-top: 8px;
+}
+
+@media (max-width: 800px) {
+    .sp-agenda-actions {
+        flex-basis: 100%;
+        margin-left: 0;
+    }
+
+    .sp-timer-actions {
+        justify-content: stretch;
+    }
+
+    .sp-timer-actions button {
+        flex: 1;
+    }
+
+    .sp-action {
+        white-space: normal;
+    }
+}
+
+
+/* ========================================
+   STUDY PLANNER V3
+======================================== */
+
+#plannerPage {
+    gap: 18px;
+    --sp-ink: #292b49;
+    --sp-muted: #67697c;
+}
+
+
+/* Hero Section */
+
+#plannerPage .sp-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    min-height: 220px;
+    padding: 30px 34px;
+    border: 1px solid #fff;
+    border-radius: 26px;
+    background: linear-gradient(
+        115deg,
+        #f9fcf4 0%,
+        #e5f3de 55%,
+        #f9e8cb 100%
+    );
+    box-shadow: 0 7px 28px #292b4909;
+}
+
+#plannerPage .sp-hero-copy {
+    position: relative;
+    z-index: 2;
+    max-width: 64%;
+    display: grid;
+    gap: 10px;
+    min-width: 0;
+}
+
+.sp-eyebrow {
+    display: block;
+    font: 800 10px 'Plus Jakarta Sans', sans-serif;
+    letter-spacing: .12em;
+    color: #59805c;
+    text-transform: uppercase;
+}
+
+#plannerPage .sp-hero h2 {
+    font: 800 clamp(24px, 2.5vw, 34px)/1.15
+        'Plus Jakarta Sans', sans-serif;
+    letter-spacing: -.045em;
+    margin: 0;
+    max-width: 440px;
+}
+
+#plannerPage .sp-hero p {
+    font-size: 13px;
+    line-height: 1.65;
+    color: #555b64;
+    max-width: 390px;
+    margin: 0;
+}
+
+#plannerPage .sp-hero-actions {
+    display: flex;
+    gap: 9px;
+    flex-wrap: wrap;
+    margin-top: 5px;
+}
+
+#plannerPage .sp-hero-actions button,
+#plannerPage .sp-add,
+#plannerPage .sp-tip button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+}
+
+#plannerPage .sp-hero-actions svg,
+#plannerPage .sp-add svg,
+#plannerPage .sp-tip button svg {
+    width: 16px;
+    height: 16px;
+}
+
+#plannerPage .sp-hero-cta {
+    background: #365e46;
+    border-color: #365e46;
+    padding: 12px 17px;
+}
+
+#plannerPage .sp-hero-cta:hover {
+    background: #294b35;
+}
+
+#plannerPage .sp-hero-secondary {
+    background: #ffffffd9;
+    border-color: #ffffff;
+    padding: 12px 15px;
+}
+
+
+/* Hero Illustration */
+
+#plannerPage .sp-hero-art {
+    position: absolute;
+    right: 12px;
+    bottom: 0;
+    width: 35%;
+    height: 100%;
+    pointer-events: none;
+    isolation: isolate;
+}
+
+#plannerPage .sp-art-orbit {
+    position: absolute;
+    width: 190px;
+    height: 190px;
+    border-radius: 50%;
+    background: #fff8d5aa;
+    right: 19%;
+    bottom: 6%;
+    box-shadow: 0 0 0 14px #ffffff29;
+}
+
+#plannerPage .sp-mascot {
+    position: absolute;
+    bottom: 1%;
+    right: 18%;
+    width: 70%;
+    height: 94%;
+    object-fit: contain;
+    filter: drop-shadow(0 8px 12px #58634722);
+}
+
+#plannerPage .sp-art-calendar {
+    position: absolute;
+    z-index: 1;
+    bottom: 15%;
+    right: 1%;
+    width: 83px;
+    padding: 8px;
+    background: #fdfbf6;
+    border: 1px solid #fff;
+    border-radius: 13px;
+    box-shadow: 0 8px 20px #776a4a21;
+    transform: rotate(9deg);
+}
+
+#plannerPage .sp-art-calendar-top {
+    color: #77689d;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: .1em;
+    text-align: center;
+    background: #ece2fa;
+    padding: 5px;
+    border-radius: 6px;
+    margin-bottom: 5px;
+}
+
+#plannerPage .sp-art-calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4px;
+}
+
+#plannerPage .sp-art-calendar-grid span {
+    height: 13px;
+    border-radius: 4px;
+    background: #e8eee4;
+    text-align: center;
+    font-size: 9px;
+    line-height: 13px;
+    color: #44724a;
+}
+
+#plannerPage .sp-art-calendar-grid .marked {
+    background: #b8dda9;
+    font-weight: 800;
+}
+
+#plannerPage .sp-art-star {
+    position: absolute;
+    right: 12%;
+    top: 12%;
+    color: #dba84c;
+    font-size: 28px;
+    transform: rotate(12deg);
+}
+
+
+/* ========================================
+   STATISTICS CARDS
+======================================== */
+
+#plannerPage .sp-stats {
+    gap: 12px;
+}
+
+#plannerPage .sp-stat-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 16px 20px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#plannerPage .sp-stat-mint {
+    background: linear-gradient(150deg, #f9fcf7, #e4f2de);
+}
+
+#plannerPage .sp-stat-peach {
+    background: linear-gradient(150deg, #fffdf6, #f8eacb);
+}
+
+#plannerPage .sp-stat-lilac {
+    background: linear-gradient(150deg, #fdfaff, #eae2f8);
+}
+
+#plannerPage .sp-stat-top {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+#plannerPage .sp-stat-top small {
+    font-weight: 600;
+    font-size: 11px;
+    color: #55596a;
+}
+
+#plannerPage .sp-stat-icon {
+    width: 32px;
+    height: 32px;
+    flex: 0 0 32px;
+    background: #ffffffc7;
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+    color: #567b54;
+}
+
+#plannerPage .sp-stat-peach .sp-stat-icon {
+    color: #967126;
+}
+
+#plannerPage .sp-stat-lilac .sp-stat-icon {
+    color: #785ca9;
+}
+
+#plannerPage .sp-stat-icon svg {
+    width: 17px;
+    height: 17px;
+}
+
+#plannerPage .sp-stat {
+    margin: 0;
+    font-size: 25px;
+    line-height: 1.2;
+}
+
+#plannerPage .sp-stat-detail {
+    font-size: 11px;
+    color: #656477;
+    line-height: 1.4;
+}
+
+#plannerPage .sp-progress-track {
+    height: 6px;
+    border-radius: 10px;
+    background: #fff9;
+    overflow: hidden;
+    margin-top: 3px;
+}
+
+#plannerPage .sp-progress-track span {
+    display: block;
+    height: 100%;
+    background: #9b80c8;
+    border-radius: 10px;
+    transition: width .25s;
+}
+
+
+/* ========================================
+   CALENDAR V3 & NAVIGATION
+======================================== */
+
+#plannerPage .sp-grid {
+    gap: 16px;
+    grid-template-columns: minmax(0, 1fr);
+}
+
+#plannerPage .sp-calendar-panel,
+#plannerPage .sp-list-panel {
+    background: #fffdfaeb;
+    border-radius: 23px;
+    padding: 22px;
+}
+
+#plannerPage .sp-head h2 {
+    margin-top: 5px;
+    font-size: 20px;
+}
+
+#plannerPage .sp-calendar-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+#plannerPage .sp-views {
+    display: flex;
+    gap: 3px;
+    background: #efeee9;
+    padding: 4px;
+    border-radius: 11px;
+}
+
+#plannerPage .sp-view {
+    border: 0;
+    background: transparent;
+    border-radius: 8px;
+    color: #67677b;
+    font-weight: 600;
+    font-size: 11px;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+#plannerPage .sp-view.active {
+    background: #fff;
+    color: #365e46;
+    box-shadow: 0 2px 6px #292b4910;
+}
+
+#plannerPage .sp-week-note {
+    font-size: 11px;
+    color: #65677b;
+}
+
+#plannerPage .sp-nav-arrow {
+    font-size: 20px;
+    line-height: 1;
+    padding: 6px 12px;
+}
+
+#plannerPage .sp-today {
+    padding: 8px 11px;
+}
+
+#plannerPage .sp-calendar {
+    gap: 7px;
+    margin-top: 14px;
+}
+
+#plannerPage .sp-weekday {
+    font-weight: 600;
+    padding: 2px;
+}
+
+#plannerPage .sp-day {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 4px;
+    background: #f5f4f0;
+    padding: 9px 3px;
+    min-height: 72px;
+    transition: background .15s, border-color .15s;
+}
+
+#plannerPage .sp-day:hover {
+    background: #e8eee1;
+}
+
+#plannerPage .sp-day.selected {
+    background: #dcefd9;
+    border-color: #9ac49a;
+    color: #326540;
+}
+
+#plannerPage .sp-day.is-today:not(.selected) {
+    border-color: #a5c9a1;
+}
+
+#plannerPage .sp-day-num {
+    font-size: 15px;
+    font-weight: 800;
+}
+
+#plannerPage .sp-day-count {
+    font-size: 9px;
+    font-weight: 500;
+    color: #626578;
+}
+
+#plannerPage .sp-dots {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    min-height: 6px;
+}
+
+#plannerPage .sp-mini-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--sp-accent, #54875d);
+}
+
+#plannerPage .sp-mini-dot.finished {
+    opacity: .4;
+}
+
+#plannerPage .sp-month .sp-day {
+    min-height: 50px;
+}
+
+#plannerPage .sp-single-day {
+    grid-template-columns: 1fr;
+}
+
+#plannerPage .sp-single-day .sp-day {
+    min-height: 64px;
+}
+
+#plannerPage .sp-day.sp-drop-target {
+    border: 2px dashed #54875d;
+    background: #dcefd9;
+}
+
+
+/* ========================================
+   AGENDA TIMELINE
+======================================== */
+
+#plannerPage .sp-list-subtitle {
+    font-size: 12px;
+    color: #626578;
+    margin: 7px 0 0;
+}
+
+#plannerPage .sp-timeline {
+    gap: 11px;
+    margin-top: 15px;
+}
+
+#plannerPage .sp-timeline .sp-agenda {
+    border-left: 4px solid var(--sp-accent);
+    border-radius: 13px;
+    padding: 13px 12px;
+    background: color-mix(in srgb, var(--sp-bg) 75%, white);
+    box-shadow: 0 2px 5px #292b4905;
+}
+
+#plannerPage .sp-timeline .sp-agenda[draggable=true] {
+    cursor: grab;
+}
+
+#plannerPage .sp-timeline .sp-agenda[draggable=true]:active {
+    cursor: grabbing;
+}
+
+#plannerPage .sp-timeline .sp-agenda-info strong {
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+#plannerPage .sp-timeline .sp-agenda-info p {
+    line-height: 1.5;
+}
+
+#plannerPage .sp-timeline .sp-time {
+    font-size: 14px;
+}
+
+#plannerPage .sp-timeline .sp-action:hover {
+    background: #fff;
+}
+
+
+/* Empty State */
+
+#plannerPage .sp-empty-state {
+    display: grid;
+    justify-items: center;
+    text-align: center;
+    gap: 8px;
+    padding: 28px 12px;
+    background: #f5f5ef;
+    border: 1px dashed #d8ded2;
+    border-radius: 16px;
+}
+
+#plannerPage .sp-empty-icon {
+    width: 45px;
+    height: 45px;
+    background: #e1efdc;
+    color: #59805c;
+    display: grid;
+    place-items: center;
+    border-radius: 15px;
+}
+
+#plannerPage .sp-empty-state strong {
+    font-size: 14px;
+}
+
+#plannerPage .sp-empty-state p {
+    font-size: 12px;
+    color: #67697b;
+}
+
+#plannerPage .sp-add {
+    background: #e8f2e3;
+    color: #365e46;
+    border-color: #d7e8d2;
+}
+
+
+/* ========================================
+   STUDY TIPS
+======================================== */
+
+#plannerPage .sp-tip {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    background: linear-gradient(120deg, #fff7e5, #f9edd6);
+    padding: 17px 20px;
+}
+
+#plannerPage .sp-tip-icon {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    flex: 0 0 40px;
+    border-radius: 13px;
+    color: #957325;
+    background: #fffdf6;
+}
+
+#plannerPage .sp-tip > div {
+    flex: 1;
+    min-width: 0;
+}
+
+#plannerPage .sp-tip h2 {
+    font-size: 14px;
+    margin: 0 0 4px;
+}
+
+#plannerPage .sp-tip p {
+    font-size: 11px;
+}
+
+#plannerPage .sp-tip button {
+    flex-shrink: 0;
+}
+
+
+/* ========================================
+   FOCUS TIMER V3
+======================================== */
+
+#plannerPage .sp-timer {
+    background: linear-gradient(120deg, #e3f1df, #fffdfa);
+    border: 1px solid white;
+}
+
+#plannerPage .sp-clock {
+    font-size: 32px;
+    color: #365e46;
+}
+
+#plannerPage .sp-focus-progress {
+    appearance: none;
+    width: 100%;
+    height: 8px;
+    border: 0;
+    border-radius: 20px;
+    overflow: hidden;
+    background: #fff;
+    color: #76b879;
+}
+
+#plannerPage .sp-focus-progress::-webkit-progress-bar {
+    background: #fff;
+    border-radius: 20px;
+}
+
+#plannerPage .sp-focus-progress::-webkit-progress-value {
+    background: #76b879;
+    border-radius: 20px;
+    transition: width .3s;
+}
+
+#plannerPage .sp-focus-progress::-moz-progress-bar {
+    background: #76b879;
+    border-radius: 20px;
+}
+
+
+/* ========================================
+   AI SCHEDULE BUILDER
+======================================== */
+
+.sp-dialog.sp-ai-dialog {
+    width: min(94vw, 900px);
+    max-width: 900px;
+    max-height: 90dvh;
+    padding: 24px 26px;
+    overflow: auto;
+    border-radius: 25px;
+    background: #fffdfa;
+}
+
+.sp-ai-dialog > .sp-head h2 {
+    font-size: 24px;
+}
+
+.sp-ai-dialog .sp-ai-subtitle {
+    font-size: 12px;
+    line-height: 1.6;
+    color: #67697c;
+    margin: 5px 0 0;
+}
+
+.sp-ai-dialog .sp-ai-form {
+    gap: 12px;
+}
+
+.sp-ai-dialog .sp-ai-layout {
+    display: grid;
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+    gap: 16px;
+    align-items: start;
+}
+
+.sp-ai-dialog .sp-ai-settings,
+.sp-ai-dialog .sp-ai-results {
+    min-width: 0;
+    display: grid;
+    gap: 14px;
+    border: 1px solid #e5e5df;
+    background: #f8f8f2;
+    border-radius: 17px;
+    padding: 17px;
+}
+
+.sp-ai-dialog .sp-ai-results {
+    background: #faf8fd;
+    border-color: #ece7f1;
+    gap: 10px;
+}
+
+.sp-ai-dialog .sp-ai-results .sp-eyebrow {
+    color: #79649f;
+}
+
+.sp-ai-dialog .sp-ai-inputs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.sp-ai-dialog .sp-consent {
+    padding: 11px;
+    background: #fff;
+    border-radius: 10px;
+    border: 1px solid #e8e6e0;
+    line-height: 1.5;
+}
+
+.sp-ai-dialog .sp-consent input {
+    flex-shrink: 0;
+    margin-top: 2px;
+    accent-color: #54875d;
+}
+
+.sp-ai-dialog .sp-ai-count {
+    font-size: 10px;
+    color: #77668f;
+    font-weight: 600;
+}
+
+
+/* AI Preview */
+
+.sp-ai-dialog .sp-ai-preview-list {
+    margin: 0;
+    max-height: min(42dvh, 360px);
+    overflow: auto;
+    overscroll-behavior: contain;
+    padding-right: 3px;
+    scrollbar-width: thin;
+    gap: 10px;
+}
+
+.sp-ai-dialog .sp-ai-placeholder {
+    display: grid;
+    justify-items: center;
+    align-content: center;
+    gap: 7px;
+    min-height: 230px;
+    text-align: center;
+    padding: 14px;
+}
+
+.sp-ai-dialog .sp-ai-placeholder img {
+    height: 105px;
+    width: 120px;
+    object-fit: contain;
+}
+
+.sp-ai-dialog .sp-ai-placeholder strong {
+    font-size: 13px;
+}
+
+.sp-ai-dialog .sp-ai-placeholder p {
+    font-size: 11px;
+    color: #6a657b;
+    line-height: 1.5;
+}
+
+.sp-ai-dialog .sp-preview {
+    background: color-mix(
+        in srgb,
+        var(--sp-bg, #e5eddf) 65%,
+        white
+    );
+    border-left: 3px solid var(--sp-accent, #54875d);
+    padding: 12px;
+    border-radius: 12px;
+    overflow-wrap: anywhere;
+}
+
+.sp-ai-dialog .sp-preview-heading {
+    display: flex;
+    gap: 9px;
+    align-items: center;
+}
+
+.sp-ai-dialog .sp-preview-heading > div {
+    min-width: 0;
+}
+
+.sp-ai-dialog .sp-preview-day {
+    background: #ffffffb8;
+    border-radius: 9px;
+    padding: 8px;
+    font-size: 14px;
+    font-weight: 800;
+    color: var(--sp-accent, #54875d);
+}
+
+.sp-ai-dialog .sp-preview-heading small {
+    display: block;
+    font-size: 10px;
+    color: #5e6274;
+    margin-bottom: 3px;
+}
+
+.sp-ai-dialog .sp-preview-heading strong {
+    display: block;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.sp-ai-dialog .sp-preview p {
+    font-size: 11px;
+    line-height: 1.6;
+    margin-top: 7px;
+}
+
+.sp-ai-dialog .sp-preview .sp-field {
+    font-size: 11px;
+}
+
+.sp-ai-dialog .sp-preview .sp-field select {
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+
+/* AI Dialog Footer */
+
+.sp-ai-dialog .sp-ai-status {
+    min-height: 19px;
+    margin: 0;
+}
+
+.sp-ai-dialog .sp-ai-footer {
+    position: sticky;
+    bottom: -24px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    padding: 12px 0;
+    background: #fffdfa;
+    z-index: 2;
+    border-top: 1px solid #ebe8e1;
+}
+
+.sp-ai-dialog .sp-ai-footer [hidden] {
+    display: none !important;
+}
+
+.sp-ai-dialog .sp-ai-footer .sp-primary {
+    background: #365e46;
+    border-color: #365e46;
+    padding: 12px 18px;
+}
+
+.sp-ai-dialog .sp-ai-footer .sp-primary:hover {
+    background: #294b35;
+}
+
+
+/* ========================================
+   ACCESSIBILITY
+======================================== */
+
+#plannerPage button:focus-visible,
+.sp-ai-dialog button:focus-visible,
+.sp-ai-dialog input:focus-visible,
+.sp-ai-dialog select:focus-visible {
+    outline: 2px solid #4677a0;
+    outline-offset: 2px;
+}
+
+
+/* ========================================
+   RESPONSIVE DESIGN V3
+======================================== */
+
+@media (min-width: 1250px) {
+    #plannerPage .sp-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    #plannerPage {
+        gap: 13px;
+    }
+
+    #plannerPage .sp-hero {
+        padding: 20px 16px;
+        min-height: 215px;
+        border-radius: 21px;
+        align-items: flex-start;
+    }
+
+    #plannerPage .sp-hero-copy {
+        max-width: 74%;
+        gap: 8px;
+    }
+
+    #plannerPage .sp-hero h2 {
+        font-size: 24px;
+    }
+
+    #plannerPage .sp-hero p {
+        font-size: 11px;
+        max-width: 220px;
+    }
+
+    #plannerPage .sp-hero-art {
+        right: 0;
+        width: 38%;
+        height: 74%;
+    }
+
+    #plannerPage .sp-art-orbit {
+        width: 100px;
+        height: 100px;
+        right: 8%;
+        bottom: 9%;
+    }
+
+    #plannerPage .sp-mascot {
+        width: 94%;
+        right: 0;
+        bottom: 6%;
+    }
+
+    #plannerPage .sp-art-calendar {
+        display: none;
+    }
+
+    #plannerPage .sp-art-star {
+        right: 8%;
+        top: 0;
+        font-size: 20px;
+    }
+
+    #plannerPage .sp-hero-actions {
+        gap: 6px;
+    }
+
+    #plannerPage .sp-hero-actions button {
+        padding: 9px 10px;
+        font-size: 10px;
+        gap: 5px;
+    }
+
+    #plannerPage .sp-hero-actions svg {
+        width: 13px;
+        height: 13px;
+    }
+
+    #plannerPage .sp-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    #plannerPage .sp-stat-card {
+        padding: 12px;
+        gap: 5px;
+    }
+
+    #plannerPage .sp-stat-lilac {
+        grid-column: 1 / -1;
+    }
+
+    #plannerPage .sp-stat-top {
+        gap: 6px;
+    }
+
+    #plannerPage .sp-stat-top small {
+        font-size: 10px;
+    }
+
+    #plannerPage .sp-stat-icon {
+        width: 26px;
+        height: 26px;
+        flex-basis: 26px;
+    }
+
+    #plannerPage .sp-stat-icon svg {
+        width: 14px;
+        height: 14px;
+    }
+
+    #plannerPage .sp-stat {
+        font-size: 21px;
+    }
+
+    #plannerPage .sp-calendar-panel,
+    #plannerPage .sp-list-panel {
+        padding: 14px;
+        border-radius: 18px;
+    }
+
+    #plannerPage .sp-head h2 {
+        font-size: 17px;
+    }
+
+    #plannerPage .sp-view {
+        padding: 7px 9px;
+        font-size: 10px;
+    }
+
+    #plannerPage .sp-calendar {
+        gap: 3px;
+    }
+
+    #plannerPage .sp-day {
+        min-height: 55px;
+        padding: 6px 1px;
+    }
+
+    #plannerPage .sp-day-count {
+        font-size: 8px;
+    }
+
+    #plannerPage .sp-day-num {
+        font-size: 13px;
+    }
+
+    #plannerPage .sp-month .sp-day {
+        min-height: 44px;
+    }
+
+    #plannerPage .sp-tip {
+        flex-wrap: wrap;
+        padding: 15px;
+    }
+
+    #plannerPage .sp-tip button {
+        margin-left: 53px;
+    }
+
+    #plannerPage .sp-timeline .sp-agenda {
+        padding: 10px;
+    }
+
+    #plannerPage .sp-timeline .sp-time {
+        font-size: 12px;
+    }
+
+    #plannerPage .sp-timeline .sp-agenda-actions {
+        justify-content: flex-start;
+    }
+
+    #plannerPage .sp-clock {
+        font-size: 25px;
+    }
+
+    .sp-dialog.sp-ai-dialog {
+        width: 94vw;
+        padding: 17px;
+        max-height: 90dvh;
+        border-radius: 20px;
+    }
+
+    .sp-ai-dialog > .sp-head h2 {
+        font-size: 20px;
+    }
+
+    .sp-ai-dialog .sp-ai-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    .sp-ai-dialog .sp-ai-settings,
+    .sp-ai-dialog .sp-ai-results {
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .sp-ai-dialog .sp-ai-preview-list {
+        max-height: 310px;
+    }
+
+    .sp-ai-dialog .sp-ai-placeholder {
+        min-height: 160px;
+    }
+
+    .sp-ai-dialog .sp-ai-placeholder img {
+        height: 72px;
+    }
+
+    .sp-ai-dialog .sp-ai-footer {
+        bottom: -17px;
+    }
+
+    .sp-ai-dialog .sp-ai-footer button {
+        font-size: 11px;
+        flex: 1;
+        padding: 11px 8px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #plannerPage * {
+        transition: none !important;
+    }
+}
+
+
+/* ========================================
+   COMPACT PLANNER LAYOUT
+======================================== */
+
+#plannerPage .sp-compact-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding: 0 0 2px;
+}
+
+#plannerPage .sp-compact-toolbar .sp-intro {
+    margin: 0;
+    color: #53566a;
+    line-height: 1.55;
+}
+
+#plannerPage .sp-compact-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+#plannerPage .sp-compact-actions button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 11px 15px;
+}
+
+#plannerPage .sp-compact-actions svg {
+    width: 15px;
+    height: 15px;
+}
+
+#plannerPage .sp-timer-visual {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+#plannerPage .sp-focus-mascot {
+    width: 88px;
+    height: 88px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+@media (max-width: 650px) {
+    #plannerPage .sp-compact-toolbar {
+        gap: 8px;
+    }
+
+    #plannerPage .sp-compact-actions {
+        width: 100%;
+    }
+
+    #plannerPage .sp-compact-actions button {
+        flex: 1;
+        min-width: 0;
+        padding: 10px 8px;
+        font-size: 11px;
+    }
+
+    #plannerPage .sp-focus-mascot {
+        width: 58px;
+        height: 58px;
+    }
+
+    #plannerPage .sp-timer-visual {
+        gap: 5px;
+    }
+}
+
+
+/* ========================================
+   STUDY BUDDY — BENTO LAYOUT
+======================================== */
+
+#plannerPage {
+    container-type: inline-size;
+}
+
+#plannerPage .sp-bento {
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+    gap: 16px;
+}
+
+#plannerPage .sp-bento-main {
+    display: grid;
+    min-width: 0;
+    gap: 16px;
+}
+
+#plannerPage .sp-buddy {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+    padding: 22px 18px;
+    background: linear-gradient(155deg, #fffaf1, #eee6fa);
+    border: 1px solid white;
+    min-width: 0;
+}
+
+#plannerPage .sp-buddy-label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    align-self: flex-start;
+    color: #78649b;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: .1em;
+}
+
+#plannerPage .sp-buddy-label svg,
+#plannerPage .sp-buddy-tip svg {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+}
+
+#plannerPage .sp-buddy-art {
+    width: min(100%, 220px);
+    aspect-ratio: 1;
+    display: grid;
+    place-items: center;
+}
+
+#plannerPage .sp-buddy-art img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+#plannerPage .sp-buddy h2 {
+    font-size: 19px;
+    line-height: 1.35;
+    margin: 0;
+}
+
+#plannerPage .sp-buddy-copy {
+    font-size: 12px;
+    line-height: 1.65;
+    color: #646479;
+    margin: 0;
+}
+
+#plannerPage .sp-buddy-tip {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    text-align: left;
+    font-size: 11px;
+    line-height: 1.55;
+    background: #ffffffa8;
+    border-radius: 12px;
+    padding: 12px;
+    width: 100%;
+    color: #6b5b43;
+}
+
+#plannerPage .sp-buddy-action {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    padding: 12px;
+}
+
+#plannerPage .sp-buddy-action svg {
+    width: 15px;
+    height: 15px;
+}
+
+
+/* ========================================
+   BENTO RESPONSIVE DESIGN
+======================================== */
+
+@container (min-width: 860px) {
+    #plannerPage .sp-bento {
+        grid-template-columns:
+            minmax(0, 1fr)
+            minmax(240px, 28%);
+    }
+
+    #plannerPage .sp-bento-main .sp-agenda {
+        flex-wrap: wrap;
+    }
+
+    #plannerPage .sp-bento-main .sp-agenda-actions {
+        flex-basis: 100%;
+        justify-content: flex-end;
+        flex-wrap: wrap;
+    }
+}
+
+@container (max-width: 859px) {
+    #plannerPage .sp-buddy {
+        max-width: none;
+    }
+
+    #plannerPage .sp-buddy-art {
+        width: 160px;
+    }
+}
+
+
+/* ========================================
+   FINAL LAYOUT ADJUSTMENTS
+======================================== */
+
+#plannerPage .sp-compact-toolbar {
+    margin-top: -20px;
+}
+
+#plannerPage .sp-compact-toolbar button {
+    display: none !important;
+}

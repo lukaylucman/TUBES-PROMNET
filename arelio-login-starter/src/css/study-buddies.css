@@ -1,0 +1,756 @@
+
+/* ========================================
+   MASCOT & GENERAL COMPONENTS
+======================================== */
+
+.av2-mascot {
+    display: block;
+    object-fit: contain;
+    max-width: 100%;
+    height: auto;
+    flex: none;
+}
+
+.av2-note {
+    font-size: 12px;
+    color: #53576e;
+    line-height: 1.55;
+}
+
+.av2-recent,
+.av2-heatmap {
+    padding: 22px;
+    border: 1px solid #ffffffb0;
+    border-radius: 22px;
+    color: #292b49;
+}
+
+
+/* ========================================
+   MY MATERIALS — RECENT STUDY
+======================================== */
+
+.av2-recent {
+    margin-top: 18px;
+    background: #f5f8f0;
+}
+
+.av2-recent h2,
+.av2-heatmap h2 {
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: -.035em;
+}
+
+.av2-recent-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+    gap: 10px;
+    margin-top: 14px;
+}
+
+.av2-recent-item {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    text-align: left;
+    padding: 12px;
+    border-radius: 13px;
+    background: #f6faf0;
+    border: 1px solid #ffffffb0;
+    min-width: 0;
+    cursor: pointer;
+}
+
+.av2-file {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 9px;
+    background: #e2d7f5;
+    color: #654994;
+    font-size: 10px;
+    font-weight: 800;
+    flex: none;
+}
+
+.av2-file-info {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.av2-file-info strong,
+.av2-file-info small {
+    display: block;
+    font-size: 12px;
+}
+
+.av2-file-info small {
+    color: #59685c;
+    margin-top: 4px;
+    font-size: 11px;
+}
+
+.av2-arrow {
+    font-size: 18px;
+    color: #43714b;
+}
+
+
+/* ========================================
+   EMPTY STATE ILLUSTRATIONS
+======================================== */
+
+.av2-illustrated > .empty-folder-art,
+.av2-illustrated > svg {
+    display: none;
+}
+
+.av2-illustrated > .av2-mascot {
+    width: 155px;
+    margin: 0 auto 12px;
+}
+
+
+/* ========================================
+   QUIZ STUDIO — STATISTICS
+======================================== */
+
+.av2-quiz-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.av2-quiz-stat {
+    display: grid;
+    gap: 8px;
+    padding: 17px 20px;
+    border: 1px solid #ffffffb0;
+    border-radius: 18px;
+    background: linear-gradient(120deg, #fbf8fd, #eee7f8);
+}
+
+.av2-quiz-stat:nth-child(2) {
+    background: linear-gradient(120deg, #f5faef, #e5efdf);
+}
+
+.av2-quiz-stat:nth-child(3) {
+    background: linear-gradient(120deg, #fffaf0, #f9edd6);
+}
+
+.av2-quiz-stat span {
+    font-size: 12px;
+    color: #41445d;
+}
+
+.av2-quiz-stat strong {
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: -.04em;
+}
+
+
+/* ========================================
+   QUIZ STUDIO — PANEL LAYOUT
+======================================== */
+
+#quizPage .q-grid > .q-panel:first-child {
+    background: #fffdfaeb;
+}
+
+#quizPage .q-grid > .q-panel:nth-child(2) {
+    background: linear-gradient(145deg, #fffdfa, #f4eff9);
+}
+
+#quizPage .q-grid {
+    align-items: stretch;
+}
+
+#quizPage .q-grid > .q-panel {
+    display: flex;
+    flex-direction: column;
+}
+
+#quizPage .q-grid > .q-panel:nth-child(2) .q-consent {
+    margin-top: 14px;
+    padding-top: 0;
+}
+
+#quizPage .q-grid .q-primary {
+    background: #292b49;
+}
+
+#quizPage .q-grid .q-primary:disabled {
+    opacity: .55;
+}
+
+
+/* ========================================
+   QUIZ GENERATING & RESULT MASCOT
+======================================== */
+
+#quizPage .av2-generating {
+    display: grid;
+    justify-items: center;
+    text-align: center;
+    gap: 10px;
+    padding: 28px;
+    background: #f5effa;
+}
+
+#quizPage .av2-generating .av2-mascot {
+    width: 180px;
+}
+
+#quizPage .av2-generating .q-spinner {
+    margin: 0;
+}
+
+#quizPage .q-result-score .av2-mascot {
+    width: 92px;
+}
+
+#quizPage .q-result-summary {
+    background: #f6f3fa;
+}
+
+
+/* ========================================
+   MY PROGRESS — PANEL LAYOUT
+======================================== */
+
+#progressPage .ap-hero {
+    background: linear-gradient(120deg, #f9fcfc, #e8f1f6);
+}
+
+#progressPage .ap-columns {
+    align-items: stretch;
+}
+
+#progressPage .ap-columns > .ap-panel:first-child {
+    background: #fffdfaeb;
+}
+
+#progressPage .ap-columns > .ap-panel:nth-child(2) {
+    background: #fffdfaeb;
+}
+
+
+/* ========================================
+   STUDY ACTIVITY HEATMAP
+======================================== */
+
+.av2-heatmap {
+    background: #f7faf3;
+}
+
+.av2-heat-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.av2-heat-head strong {
+    font-size: 15px;
+    color: #356747;
+    white-space: nowrap;
+}
+
+.av2-heat-scroll {
+    display: grid;
+    grid-template-columns: 32px minmax(0, 1fr);
+    gap: 8px;
+    overflow-x: auto;
+    padding: 3px;
+}
+
+.av2-days {
+    display: grid;
+    grid-template-rows: repeat(7, 1fr);
+    gap: 4px;
+    font-size: 10px;
+    color: #536554;
+    align-items: center;
+}
+
+.av2-heat-grid {
+    display: grid;
+    grid-template-rows: repeat(7, 1fr);
+    grid-auto-flow: column;
+    grid-template-columns: repeat(12, minmax(14px, 1fr));
+    gap: 4px;
+    min-width: 220px;
+}
+
+
+/* ========================================
+   HEATMAP ACTIVITY LEVELS
+======================================== */
+
+.av2-day {
+    height: 20px;
+    border: 0;
+    border-radius: 4px;
+    background: #f5f8ee;
+    cursor: pointer;
+}
+
+.av2-day[data-level="1"] {
+    background: #b7d8a9;
+}
+
+.av2-day[data-level="2"] {
+    background: #84bb80;
+}
+
+.av2-day[data-level="3"] {
+    background: #538d59;
+}
+
+.av2-day[data-level="4"] {
+    background: #285d3d;
+}
+
+.av2-day[data-level="future"] {
+    background: transparent;
+    border: 1px dashed #aabdab;
+    cursor: default;
+}
+
+.av2-day:focus-visible {
+    outline: 2px solid #292b49;
+    outline-offset: 2px;
+}
+
+
+/* ========================================
+   HEATMAP DETAILS & LEGEND
+======================================== */
+
+.av2-heat-detail {
+    margin-top: 10px;
+}
+
+.av2-legend {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 5px;
+    font-size: 10px;
+    color: #46564b;
+}
+
+.av2-legend .av2-day {
+    width: 13px;
+    height: 13px;
+    cursor: default;
+}
+
+.av2-heat-empty {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+    font-size: 12px;
+}
+
+.av2-heat-empty .av2-mascot {
+    width: 70px;
+}
+
+
+/* ========================================
+   ACHIEVEMENTS — VISUAL STYLE
+======================================== */
+
+#achievementsPage .aa-hero {
+    background: linear-gradient(120deg, #fffaf0, #f8ecd6);
+}
+
+#achievementsPage .aa-locked {
+    background: #f5f3f6;
+}
+
+#achievementsPage .aa-card[hidden] {
+    display: none !important;
+}
+
+
+/* ========================================
+   ACHIEVEMENT FILTER
+======================================== */
+
+.av2-filter {
+    display: flex;
+    gap: 4px;
+    flex-wrap: wrap;
+    background: #f4f0f7;
+    padding: 4px;
+    border-radius: 11px;
+}
+
+.av2-filter button {
+    padding: 8px 11px;
+    border-radius: 8px;
+    font-size: 12px;
+    color: #59446f;
+    cursor: pointer;
+}
+
+.av2-filter button[aria-pressed=true] {
+    background: #59446f;
+    color: #fff;
+}
+
+
+/* ========================================
+   ACHIEVEMENT CELEBRATION
+======================================== */
+
+.av2-celebration {
+    background: #fff5df;
+}
+
+.av2-celebration .av2-mascot {
+    width: 72px;
+}
+
+.av2-celebration > svg {
+    display: none;
+}
+
+
+/* ========================================
+   ACCESSIBILITY
+======================================== */
+
+.av2-recent-item:focus-visible,
+.av2-filter button:focus-visible {
+    outline: 2px solid #55427c;
+    outline-offset: 2px;
+}
+
+
+/* ========================================
+   BASE RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 600px) {
+    .av2-quiz-stats {
+        gap: 7px;
+    }
+
+    .av2-quiz-stat {
+        padding: 11px;
+        gap: 5px;
+    }
+
+    .av2-quiz-stat strong {
+        font-size: 20px;
+    }
+
+    .av2-quiz-stat span {
+        font-size: 11px;
+    }
+
+    .av2-heatmap,
+    .av2-recent {
+        padding: 15px;
+    }
+
+    .av2-heat-head {
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .av2-day {
+        height: 16px;
+    }
+
+    #achievementsPage .aa-heading {
+        flex-wrap: wrap;
+    }
+}
+
+
+/* ========================================
+   COMPACT QUIZ SETUP
+   Four standard rows with scrolling
+======================================== */
+
+#quizPage .q-grid {
+    align-items: stretch;
+}
+
+#quizPage .q-grid > .q-panel {
+    margin-bottom: 0;
+}
+
+#quizPage .q-grid {
+    margin-bottom: 16px;
+}
+
+#quizPage .q-grid .q-source-list {
+    max-height: 272px;
+    min-height: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    align-content: start;
+    grid-auto-rows: max-content;
+    scrollbar-width: thin;
+    scrollbar-color: #b8c8b5 transparent;
+    overscroll-behavior-y: contain;
+    padding-right: 5px;
+    margin: 12px 0;
+}
+
+#quizPage .q-grid .q-source {
+    min-height: 62px;
+}
+
+#quizPage .q-grid > .q-panel:nth-child(2) .q-label:not(:first-child) {
+    margin: 12px 0 8px;
+}
+
+#quizPage .q-grid > .q-panel:nth-child(2) .q-consent {
+    margin-top: 14px;
+    padding-top: 0;
+}
+
+#quizPage .q-grid .q-primary {
+    margin-top: 12px;
+}
+
+#quizPage .q-grid .q-error:empty {
+    display: none;
+}
+
+#progressPage .ap-columns {
+    align-items: start;
+}
+
+.av2-filter button[aria-pressed=true] {
+    background: #6d5e86;
+}
+
+@media (max-width: 800px) {
+    #quizPage .q-grid {
+        grid-template-columns: minmax(0, 1fr);
+        align-items: start;
+    }
+
+    #quizPage .q-grid .q-source-list {
+        max-height: 272px;
+    }
+}
+
+
+/* ========================================
+   COMPACT PAGE INTRODUCTIONS
+======================================== */
+
+#quizPage > .q-intro {
+    margin-top: -20px;
+}
+
+#progressPage > .ap-sub,
+#achievementsPage > .ap-sub {
+    margin-top: -20px;
+}
+
+#settingsPage > h2:first-child {
+    margin-top: -20px;
+}
+
+
+/* ========================================
+   ACHIEVEMENT TROPHY MASCOT
+======================================== */
+
+#achievementsPage .aa-hero-icon.av2-trophy-mascot {
+    width: 104px;
+    height: 104px;
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+}
+
+#achievementsPage .aa-hero-icon > .av2-mascot {
+    display: none;
+}
+
+#achievementsPage .aa-hero-icon.av2-trophy-mascot > svg {
+    display: none;
+}
+
+#achievementsPage .aa-hero-icon.av2-trophy-mascot > .av2-mascot {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+
+/* ========================================
+   RESPONSIVE PAGE INTRODUCTIONS
+======================================== */
+
+@media (max-width: 600px) {
+    #quizPage > .q-intro {
+        margin-top: -10px;
+    }
+
+    #progressPage > .ap-sub,
+    #achievementsPage > .ap-sub {
+        margin-top: -18px;
+    }
+
+    #settingsPage > h2:first-child {
+        margin-top: -10px;
+    }
+
+    #achievementsPage .aa-hero-icon.av2-trophy-mascot {
+        width: 80px;
+        height: 80px;
+    }
+}
+
+
+/* ========================================
+   ARELIO SETTINGS REDESIGN
+======================================== */
+
+#settingsPage {
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+}
+
+#settingsPage > h2:first-child {
+    margin-top: -18px;
+    font-size: 19px;
+}
+
+#settingsPage > p {
+    margin-bottom: 18px;
+}
+
+
+/* ========================================
+   GOOGLE DRIVE SETTINGS
+======================================== */
+
+#settingsPage .drive-settings-card {
+    width: 100%;
+    max-width: none;
+    padding: 22px;
+    border-radius: 22px;
+    background: linear-gradient(
+        135deg,
+        #f8fcf5,
+        #eaf2e5
+    );
+}
+
+
+/* ========================================
+   ACCOUNT & PRIVACY CARDS
+======================================== */
+
+#profileSettingsExtras {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 16px;
+    margin-top: 18px;
+}
+
+#profileSettingsExtras .pf-panel {
+    margin: 0;
+    padding: 24px;
+    border-radius: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#profileSettingsExtras .pf-panel:first-child {
+    background: linear-gradient(
+        135deg,
+        #fffdfa,
+        #f1ecf8
+    );
+}
+
+#profileSettingsExtras .pf-panel:nth-child(2) {
+    background: linear-gradient(
+        135deg,
+        #fffdfa,
+        #edf4eb
+    );
+}
+
+#profileSettingsExtras .pf-panel h2 {
+    font-size: 19px;
+    margin: 0;
+}
+
+#profileSettingsExtras .pf-panel p {
+    margin: 0;
+    line-height: 1.8;
+}
+
+#profileSettingsExtras .pf-panel button {
+    width: 100%;
+    min-height: 42px;
+    margin: 0;
+    border-radius: 12px;
+}
+
+#profileSettingsExtras .pf-panel a {
+    margin-top: auto;
+}
+
+
+/* ========================================
+   RESPONSIVE SETTINGS
+======================================== */
+
+@media (max-width: 768px) {
+    #profileSettingsExtras {
+        grid-template-columns: 1fr;
+    }
+
+    #profileSettingsExtras .pf-panel {
+        padding: 18px;
+    }
+
+    #settingsPage .drive-settings-card {
+        padding: 16px;
+    }
+
+    #settingsPage > h2:first-child {
+        margin-top: -10px;
+    }
+}
+
+
+/* ========================================
+   GLOBAL FOOTER SPACING
+======================================== */
+
+footer {
+    margin-top: 64px !important;
+}
+
+@media (max-width: 768px) {
+    footer {
+        margin-top: 40px !important;
+    }
+}

@@ -572,6 +572,10 @@ video {
   display: block;
 }
 
+.\!grid {
+  display: grid !important;
+}
+
 .grid {
   display: grid;
 }
